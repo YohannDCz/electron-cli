@@ -1,12 +1,13 @@
 # electron-cli
 
-The [shared features](https://github.com/YohannDCz#shared-features) of my projects, turned into packages, with a native version for each platform.
+The [shared features](https://github.com/YohannDCz#shared-features) of my projects, turned into packages, with a native version for each platform. Seven more packages cover the rest of a project's life, from the animations to the stores.
 
 🚧 **In creation.** This repository holds only this README for now: the list of packages to build, platform by platform. The goal is one command that adds a feature to a project, in the version made for its platform.
 
 - [The rules](#the-rules)
 - [Platforms](#platforms)
 - [Packages to create](#packages-to-create)
+- [Checked against the eight phases](#checked-against-the-eight-phases)
 - [How each feature is built, platform by platform](#how-each-feature-is-built-platform-by-platform)
 - [What is specific to each platform](#what-is-specific-to-each-platform)
 - [Planned structure](#planned-structure)
@@ -51,7 +52,7 @@ The [shared features](https://github.com/YohannDCz#shared-features) of my projec
 
 ## Packages to create
 
-✅ already a package in one of my projects · 🟡 built inside an app, to extract · ⬜ to create · ➖ not needed on this platform
+✅ already a package in one of my projects · 🟡 built inside an app, to extract · ⬜ to create · ➖ not needed on this platform · 🆕 added after the [check against the eight phases](#checked-against-the-eight-phases)
 
 ### Native
 
@@ -78,8 +79,15 @@ The [shared features](https://github.com/YohannDCz#shared-features) of my projec
 | **Waitlist** | 🟡 | 🟡 | ➖ | ➖ | ➖ | ➖ | ➖ |
 | **Contact form** | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **App tests** | ➖ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Animations** 🆕 | ➖ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Accessibility** 🆕 | ➖ | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Offline and lite version** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **SEO and sharing** 🆕 | ➖ | 🟡 | ➖ | ➖ | ➖ | ➖ | ➖ |
+| **Code quality** 🆕 | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Delivery** 🆕 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
-iOS and macOS share the same logic, but each has its own screens. On macOS, AI and the UI kit are already built inside Scheduler.
+iOS and macOS share the same logic, but each has its own screens. On macOS, AI, the UI kit and part of the accessibility are already built inside Scheduler.
 
 ### Cross-platform
 
@@ -104,8 +112,36 @@ They all use the same server packages as the native versions.
 | **Notifications** | 🟡 | ⬜ | 🟡 | ⬜ |
 | **Contact form** | ⬜ | ⬜ | ⬜ | ⬜ |
 | **App tests** | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Animations** 🆕 | 🟡 | ⬜ | 🟡 | ⬜ |
+| **Accessibility** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Offline and lite version** 🆕 | 🟡 | ⬜ | 🟡 | ⬜ |
+| **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Code quality** 🆕 | ✅ | ⬜ | 🟡 | ⬜ |
+| **Delivery** 🆕 | 🟡 | ⬜ | 🟡 | ⬜ |
 
 On the phone and desktop side, **Database** means the storage on the device. **App tests** is the "Browser tests" feature, extended to apps.
+
+## Checked against the eight phases
+
+My [GitHub profile](https://github.com/YohannDCz#project-status) follows each project through eight phases and 50 steps. Each step should be served by a package, a template, or nothing on purpose.
+
+| Phase | Already covered | New package | Not a package |
+| --- | --- | --- | --- |
+| 🧭 **Drive** | | | The seven documents: templates |
+| 📚 **Docs** | | | README, Setup, Architecture, License: templates<br>Linear: by hand |
+| 🎨 **Design** | UI kit, Design system, Responsive, Theming: **UI kit**<br>Tokens: the `tokens` folder | Animations: **Animations** | Mockups: made in Figma |
+| 🌍 **Diversity** | i18n, RTL, Local formats: **Languages** | A11y: **Accessibility**<br>Reduced motion: **Animations**<br>Low connection: **Offline and lite version** | |
+| 🛠️ **Develop** | Code: the 14 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Lint & types, Unit, Integration, Coverage: **Code quality** | |
+| ✨ **Differentiate** | AI features: **AI** | Performance: **Performance**<br>SEO: **SEO and sharing**<br>Offline, Lite version: **Offline and lite version** | Refactoring: by hand |
+| 🗄️ **Database** | Schema, Migrations, Seeds, Access rules, Populate: **Database**<br>Hosted: **Neon connection** | | |
+| 🚀 **Deploy** | Monitoring: **Monitoring** | Build, CI, Stores: **Delivery** | Hosting, Domain: set for each project |
+
+- **19 steps** were already covered by the 21 shared features. For Populate, the Database package still needs an import of real content.
+- **15 steps** had no package. Seven new ones cover them, which makes **28 packages**.
+- **11 steps** are documents, so the command creates them from templates.
+- **5 steps** stay by hand.
+
+In the other direction, 14 features have no step of their own, because they are the code of the app itself: Sign-in, Organizations, Billing, Admin panel, API, Email, File storage, Blog and legal pages, Analytics, Feature flags, Onboarding and paywall, Notifications, Waitlist and Contact form.
 
 ## How each feature is built, platform by platform
 
@@ -133,7 +169,7 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 </details>
 
 <details>
-<summary><b>🗂️ Data and content</b>: API, Database, File storage, Blog and legal pages, Languages, AI, Contact form</summary>
+<summary><b>🗂️ Data and content</b>: API, Database, File storage, Blog and legal pages, Languages, AI, Contact form, Offline and lite version</summary>
 
 **Native**
 
@@ -146,6 +182,7 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 | **Languages** | JSON (i18next) | String Catalog (`.xcstrings`) | String Catalog (`.xcstrings`) | `strings.xml` | Resource files (`.resw`) | gettext (`.po`) |
 | **AI** | Vercel AI SDK, streamed chat | Streamed with URLSession | Streamed with URLSession | Streamed with Ktor | Streamed with HttpClient | Streamed over HTTP |
 | **Contact form** | Page | SwiftUI form | SwiftUI form | Compose form | WinUI form | libadwaita form |
+| **Offline and lite version** | Service worker, lighter pages when the browser asks to save data | SwiftData copy, Low Data Mode | SwiftData copy, Low Data Mode | Room copy, WorkManager, Data Saver | SQLite copy, metered connections | SQLite copy, metered connections |
 
 **Cross-platform**
 
@@ -158,11 +195,12 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 | **Languages** | JSON (i18next) | Compose resources | ARB files | Same JSON as the web |
 | **AI** | Same AI SDK hooks | Shared stream, shared states | Streamed over HTTP | Same AI SDK hooks as the web |
 | **Contact form** | Screen | Shared form logic | Form widget | Web form |
+| **Offline and lite version** | SQLite copy, expo-network | Room copy, Ktor cache | sqflite copy, connectivity_plus | SQL plugin, lighter web pages |
 
 </details>
 
 <details>
-<summary><b>🎛️ Interface and system</b>: UI kit, Notifications</summary>
+<summary><b>🎛️ Interface and system</b>: UI kit, Notifications, Animations, Accessibility</summary>
 
 **Native**
 
@@ -170,6 +208,8 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 | --- | --- | --- | --- | --- | --- | --- |
 | **UI kit** | React, Tailwind CSS | SwiftUI | SwiftUI, AppKit where needed | Compose, Material 3 | WinUI 3, Fluent Design | GTK 4, libadwaita |
 | **Notifications** | Web Push with a service worker | UserNotifications, sent through APNs | UserNotifications, sent through APNs | Firebase Cloud Messaging, one channel per type | App notifications of the Windows App SDK, sent through WNS | Notification portal, shown by the app itself |
+| **Animations** | Motion and CSS, off with `prefers-reduced-motion` | SwiftUI, Reduce Motion | SwiftUI, Reduce Motion | Compose, follows the system animation setting | WinUI, follows the system animation setting | libadwaita, follows the system animation setting |
+| **Accessibility** | ARIA, keyboard, automatic checks | VoiceOver, Dynamic Type | VoiceOver, full keyboard access | TalkBack, Compose semantics | Narrator, UI Automation | Orca, GTK accessible roles |
 
 **Cross-platform**
 
@@ -177,11 +217,13 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 | --- | --- | --- | --- | --- |
 | **UI kit** | React Native primitives, Expo UI for native controls | Compose Multiplatform | Widgets and theme | Same React and Tailwind CSS kit as the web |
 | **Notifications** | expo-notifications | Shared schedule, each side shows its own | flutter_local_notifications | Notification plugin, shown by the app itself |
+| **Animations** | Reanimated and its reduced motion setting | Compose animations | Flutter animations, Lottie | Same as the web |
+| **Accessibility** | Labels and roles for VoiceOver and TalkBack | Compose semantics | Semantics widgets | Same as the web |
 
 </details>
 
 <details>
-<summary><b>🔍 Quality</b>: Analytics, Feature flags, Monitoring, App tests</summary>
+<summary><b>🔍 Quality</b>: Analytics, Feature flags, Monitoring, App tests, Code quality, Performance, Delivery</summary>
 
 **Native**
 
@@ -191,6 +233,9 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 | **Feature flags** | OpenFeature | OpenFeature Swift | OpenFeature Swift | OpenFeature Kotlin | OpenFeature .NET | OpenFeature Rust |
 | **Monitoring** | Sentry for Next.js | Sentry Apple | Sentry Apple | Sentry Android | Sentry for WinUI | Sentry Rust |
 | **App tests** | Playwright | XCUITest | XCUITest | Compose UI tests | MSTest on the WinUI thread | GTK tests run by `cargo test` |
+| **Code quality** | oxlint, oxfmt, TypeScript, Vitest | swift-format, Swift Testing | swift-format, Swift Testing | Android Lint, ktlint, JUnit | .NET analyzers, dotnet format, MSTest | Clippy, rustfmt, cargo test |
+| **Performance** | Lighthouse, Web Vitals | Instruments, MetricKit | Instruments | Macrobenchmark, Baseline Profiles | Windows Performance Analyzer | Sysprof |
+| **Delivery** | GitHub Actions, Vercel | TestFlight, App Store | Mac App Store, or notarized download with Sparkle for updates | App bundle, Google Play tracks | MSIX, Microsoft Store, winget | Flatpak, Flathub |
 
 **Cross-platform**
 
@@ -200,12 +245,15 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 | **Feature flags** | OpenFeature | OpenFeature Kotlin (alpha) or PostHog KMP | PostHog Flutter | OpenFeature, as on the web |
 | **Monitoring** | Sentry React Native | Sentry KMP | Sentry Flutter | Sentry for the page, Sentry Rust for the rest |
 | **App tests** | Maestro | Shared Compose UI tests | integration_test | WebdriverIO |
+| **Code quality** | Same tools as the web | ktlint, kotlin.test | flutter_lints, dart format, flutter test | Web tools, plus Clippy and rustfmt |
+| **Performance** | Start-up time and smooth lists | The tools of each system | Flutter DevTools | Web tools, plus start-up time |
+| **Delivery** | EAS Build, Submit and Update | The store of each system | Flutter build, then the store of each system | Tauri bundler and updater plugin |
 
 On Windows and Linux, the PostHog and OpenFeature versions are made for servers first, so the package has to add what an app needs, such as keeping events while offline.
 
 </details>
 
-**Admin panel** and **Waitlist** stay on the web. **Email** and the **Neon connection** stay on the server, so they need no native version.
+**Admin panel**, **Waitlist** and **SEO and sharing** (sitemap, page descriptions, sharing images) stay on the web. **Email** and the **Neon connection** stay on the server, so they need no native version.
 
 ## What is specific to each platform
 
@@ -290,6 +338,7 @@ electron-cli/
 ├── cli/                  the command that adds a feature to a project
 ├── tokens/               colours, type and spacing, exported for each platform
 ├── translations/         one source, exported to JSON, .xcstrings, strings.xml, ARB, .resw and .po
+├── templates/            outlines of the Drive and Docs documents
 └── packages/
     └── auth/             one folder per feature
         ├── contract/     routes, types and states, shared by all
@@ -339,7 +388,7 @@ Each platform folder is a package for its own build tool. One file at the root o
 ## Order of work
 
 1. **Contracts, tokens and translations**, because every platform depends on them. The API also has to publish an OpenAPI description, so the Swift, Kotlin, Dart, C# and Rust clients can be generated.
-2. **Extract what exists**: the web and Expo packages of Recursive, Singularity and Wellbeing, then the Flutter code of Binko.
+2. **Extract what exists**, starting with Code quality because every package uses it: the web and Expo packages of Recursive, Singularity and Wellbeing, then the Flutter code of Binko.
 3. **Sign-in, Billing and Notifications** in Swift and Kotlin Multiplatform: the three features that differ the most from one system to another.
 4. **UI kit** in SwiftUI and Compose.
 5. **The desktop**: Tauri first, because it reuses the web packages, then macOS, starting from Scheduler.
