@@ -36,18 +36,38 @@ The [shared features](https://github.com/YohannDCz#shared-features) of my projec
 
 ### Cross-platform: one version for several systems
 
+**With TypeScript screens**
+
 | Target | Made with | Runs on | Screens | Delivered as | First project to use it |
 | --- | --- | --- | --- | --- | --- |
 | ⚛️ **Expo** | TypeScript, plus Swift and Kotlin modules | iOS, Android | React Native, Expo UI | Workspace package with an Expo config plugin | Recursive, Wellbeing, Wordy |
+| ⚡ **Capacitor** | TypeScript, plus Swift and Kotlin plugins | iOS, Android, web | The web screens, in a web view | npm package with its native part | None yet |
+| 🖥️ **React Native desktop** | TypeScript, plus Swift and C++ or C# modules | macOS, Windows | React Native, the same screens as Expo | Workspace package | None yet |
+| 🧲 **Electron** | TypeScript, Node.js | macOS, Windows, Linux | The web screens, in a browser shipped with the app | Workspace package | None yet |
+| 🦀 **Tauri** | Rust, plus the web package | macOS, Windows, Linux, then iOS and Android | The web screens, in the system's own web view | Tauri plugin (Rust crate and JavaScript package) | None yet |
+
+**With their own language**
+
+| Target | Made with | Runs on | Screens | Delivered as | First project to use it |
+| --- | --- | --- | --- | --- | --- |
 | 🔀 **Kotlin Multiplatform** | Kotlin | Android, iOS, desktop (JVM), web in beta | Compose Multiplatform, or native screens on top of shared logic | Maven library, plus an XCFramework in a Swift package for iOS | None yet |
 | 🐦 **Flutter** | Dart, plus native plugins | iOS, Android, web, macOS, Windows, Linux | Flutter widgets | Dart package | Binko |
-| 🦀 **Tauri** | Rust, plus the web package | macOS, Windows, Linux, then iOS and Android | The web screens, in the system's own web view | Tauri plugin (Rust crate and JavaScript package) | None yet |
+| 🔷 **.NET MAUI** | C#, .NET | iOS, Android, macOS, Windows | Native controls of each system | NuGet package | None yet |
+| 🏝️ **Avalonia** | C#, .NET | Windows, macOS, Linux, iOS, Android, web | Avalonia controls, drawn by the framework | NuGet package | None yet |
+| ⏭️ **Skip** | Swift | iOS, Android | SwiftUI, shown with Jetpack Compose on Android | Swift package | None yet |
+| 🧩 **Qt** | C++, QML | Windows, macOS, Linux, iOS, Android, web | Qt Quick, drawn by the framework | CMake library | None yet |
+
+Despite its name, electron-cli isn't tied to the Electron framework, which is one target among the others.
 
 ### Which one for which app?
 
 - **It lives in the system** (menu bar, tray, shortcuts, widgets): the native packages.
-- **It already exists on the web**: Tauri for the desktop and Expo for the phone.
+- **It already exists on the web**: Tauri for the desktop and Expo for the phone. Electron if the screens must look exactly the same on every computer, Capacitor to put the web pages on the phone as they are.
+- **It already exists in Expo**: React Native desktop for macOS and Windows.
 - **It already exists in Flutter or Kotlin Multiplatform**: the same package, which also runs on the desktop.
+- **It already exists in Swift**: Skip for Android.
+- **It already exists in C#**: .NET MAUI for the phone, Avalonia if it also needs Linux.
+- **It starts from C++ code, or runs on a device other than a phone or a computer**: Qt.
 - **Android or Kotlin Multiplatform?** The logic goes in the Kotlin Multiplatform package. The Android package only adds what exists on Android alone: Compose screens, permissions and system services. Nothing is written twice.
 
 ## Packages to create
@@ -93,31 +113,61 @@ iOS and macOS share the same logic, but each has its own screens. On macOS, AI, 
 
 They all use the same server packages as the native versions.
 
-| Feature | ⚛️ Expo | 🔀 KMP | 🐦 Flutter | 🦀 Tauri |
-| --- | :---: | :---: | :---: | :---: |
-| **Sign-in** | ✅ | ⬜ | 🟡 | ⬜ |
-| **Organizations** | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Billing** | ✅ | ⬜ | 🟡 | ⬜ |
-| **AI** | 🟡 | ⬜ | 🟡 | ⬜ |
-| **API** | ✅ | ⬜ | ⬜ | ⬜ |
-| **Database** | 🟡 | ⬜ | 🟡 | ⬜ |
-| **File storage** | 🟡 | ⬜ | 🟡 | ⬜ |
-| **Blog and legal pages** | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Languages** | ✅ | ⬜ | 🟡 | ⬜ |
-| **Analytics** | ✅ | ⬜ | ⬜ | ⬜ |
-| **Feature flags** | ✅ | ⬜ | ⬜ | ⬜ |
-| **Monitoring** | ✅ | ⬜ | ⬜ | ⬜ |
-| **UI kit** | ✅ | ⬜ | 🟡 | ⬜ |
-| **Onboarding and paywall** | 🟡 | ⬜ | 🟡 | ⬜ |
-| **Notifications** | 🟡 | ⬜ | 🟡 | ⬜ |
-| **Contact form** | ⬜ | ⬜ | ⬜ | ⬜ |
-| **App tests** | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Animations** 🆕 | 🟡 | ⬜ | 🟡 | ⬜ |
-| **Accessibility** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Offline and lite version** 🆕 | 🟡 | ⬜ | 🟡 | ⬜ |
-| **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Code quality** 🆕 | ✅ | ⬜ | 🟡 | ⬜ |
-| **Delivery** 🆕 | 🟡 | ⬜ | 🟡 | ⬜ |
+**With TypeScript screens**
+
+| Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| **Sign-in** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Organizations** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Billing** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **AI** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **API** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Database** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **File storage** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Blog and legal pages** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Languages** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Analytics** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Feature flags** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Monitoring** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **UI kit** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Onboarding and paywall** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Notifications** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Contact form** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **App tests** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Animations** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Accessibility** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Offline and lite version** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Code quality** 🆕 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Delivery** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+
+**With their own language**
+
+| Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Sign-in** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Organizations** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Billing** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **AI** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **API** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Database** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **File storage** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Blog and legal pages** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Languages** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Analytics** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Feature flags** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Monitoring** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **UI kit** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Onboarding and paywall** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Notifications** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Contact form** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **App tests** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Animations** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Accessibility** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Offline and lite version** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Code quality** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Delivery** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 
 On the phone and desktop side, **Database** means the storage on the device. **App tests** is the "Browser tests" feature, extended to apps.
 
@@ -157,14 +207,23 @@ In the other direction, 14 features have no step of their own, because they are 
 | **Billing** | Stripe Checkout | StoreKit 2 | StoreKit 2 in the Mac App Store, Stripe Checkout for a direct download | Google Play Billing Library | Stripe Checkout in the browser, or Microsoft Store purchases | Stripe Checkout in the browser |
 | **Onboarding and paywall** | ➖ | SwiftUI pages, StoreKit views | Welcome window, StoreKit views | Compose pager | WinUI pages | libadwaita carousel |
 
-**Cross-platform**
+**Cross-platform, with TypeScript screens**
 
-| Feature | ⚛️ Expo | 🔀 KMP | 🐦 Flutter | 🦀 Tauri |
-| --- | --- | --- | --- | --- |
-| **Sign-in** | Better Auth for Expo, Apple and Google modules, session in SecureStore | Shared session logic, each side calls its own system sheet | Apple and Google plugins, session in secure storage | In the browser, then back to the app by a link (deep-link plugin), session in the system keyring |
-| **Organizations** | Screens, invitation opened by a deep link | Shared logic, Compose Multiplatform screens | Widgets, deep links | Web pages, invitation opened by a link |
-| **Billing** | RevenueCat or Superwall | RevenueCat for Android and iOS, Stripe on desktop | RevenueCat | Stripe Checkout in the browser |
-| **Onboarding and paywall** | Expo Router steps | Shared steps, RevenueCat paywalls | Page view | Web pages |
+| Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
+| --- | --- | --- | --- | --- | --- |
+| **Sign-in** | Better Auth for Expo, Apple and Google modules, session in SecureStore | Apple, Google and passkey plugins, session in secure storage | In the browser, session in the Keychain or the Credential Locker | In the browser, then back to the app by a link, session encrypted by safeStorage | In the browser, then back to the app by a link (deep-link plugin), session in the system keyring |
+| **Organizations** | Screens, invitation opened by a deep link | Web pages, invitation opened by a link | Same screens as Expo, app links | Web pages, invitation opened by a link | Web pages, invitation opened by a link |
+| **Billing** | RevenueCat or Superwall | RevenueCat | Stripe Checkout in the browser | Stripe Checkout in the browser | Stripe Checkout in the browser |
+| **Onboarding and paywall** | Expo Router steps | Web pages, RevenueCat paywalls | Same steps as Expo | Web pages | Web pages |
+
+**Cross-platform, with their own language**
+
+| Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Sign-in** | Shared session logic, each side calls its own system sheet | Apple and Google plugins, session in secure storage | Passkeys (.NET 11), WebAuthenticator, session in SecureStorage | In the browser, then back to the app by a link, session in the keychain of each system | Same Swift code as iOS, Android side by skip-authentication-services and skip-keychain | In the browser (Qt Network Authorization), session in the keychain of each system |
+| **Organizations** | Shared logic, Compose Multiplatform screens | Widgets, deep links | MAUI pages, app links | Avalonia pages, app links | Same SwiftUI screens as iOS, App Links | Qt Quick pages, app links |
+| **Billing** | RevenueCat for Android and iOS, Stripe on desktop | RevenueCat | Store library of each phone, Stripe Checkout on Windows | Stripe Checkout in the browser on the desktop | RevenueCat (skip-revenue) | Stripe Checkout in the browser on the desktop |
+| **Onboarding and paywall** | Shared steps, RevenueCat paywalls | Page view | Carousel | Carousel | Same SwiftUI pages as iOS | Swipe view |
 
 </details>
 
@@ -184,18 +243,31 @@ In the other direction, 14 features have no step of their own, because they are 
 | **Contact form** | Page | SwiftUI form | SwiftUI form | Compose form | WinUI form | libadwaita form |
 | **Offline and lite version** | Service worker, lighter pages when the browser asks to save data | SwiftData copy, Low Data Mode | SwiftData copy, Low Data Mode | Room copy, WorkManager, Data Saver | SQLite copy, metered connections | SQLite copy, metered connections |
 
-**Cross-platform**
+**Cross-platform, with TypeScript screens**
 
-| Feature | ⚛️ Expo | 🔀 KMP | 🐦 Flutter | 🦀 Tauri |
-| --- | --- | --- | --- | --- |
-| **API** | Same typed client | Ktor client | Generated Dart client | Same typed client as the web |
-| **Database** (on the device) | SQLite (expo-sqlite) | Room for Android, iOS and desktop, DataStore for settings | SQLite (sqflite) | SQLite (SQL plugin) |
-| **File storage** | Expo ImagePicker | Shared upload, picker of each system | image_picker | File picker and upload plugins |
-| **Blog and legal pages** | Markdown screens | Shared Markdown screens | Markdown widgets | Web pages |
-| **Languages** | JSON (i18next) | Compose resources | ARB files | Same JSON as the web |
-| **AI** | Same AI SDK hooks | Shared stream, shared states | Streamed over HTTP | Same AI SDK hooks as the web |
-| **Contact form** | Screen | Shared form logic | Form widget | Web form |
-| **Offline and lite version** | SQLite copy, expo-network | Room copy, Ktor cache | sqflite copy, connectivity_plus | SQL plugin, lighter web pages |
+| Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
+| --- | --- | --- | --- | --- | --- |
+| **API** | Same typed client | Same typed client as the web | Same typed client as the web | Same typed client as the web | Same typed client as the web |
+| **Database** (on the device) | SQLite (expo-sqlite) | SQLite plugin | SQLite module | SQLite (better-sqlite3) | SQLite (SQL plugin) |
+| **File storage** | Expo ImagePicker | Camera and file plugins | File picker module | System file windows, drag and drop | File picker and upload plugins |
+| **Blog and legal pages** | Markdown screens | Web pages | Markdown screens | Web pages | Web pages |
+| **Languages** | JSON (i18next) | Same JSON as the web | JSON (i18next) | Same JSON as the web | Same JSON as the web |
+| **AI** | Same AI SDK hooks | Same AI SDK hooks as the web | Same AI SDK hooks as the web | Same AI SDK hooks as the web | Same AI SDK hooks as the web |
+| **Contact form** | Screen | Web form | Same screen as Expo | Web form | Web form |
+| **Offline and lite version** | SQLite copy, expo-network | SQLite plugin, network plugin | SQLite copy | SQLite copy, lighter web pages | SQL plugin, lighter web pages |
+
+**Cross-platform, with their own language**
+
+| Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
+| --- | --- | --- | --- | --- | --- | --- |
+| **API** | Ktor client | Generated Dart client | C# client, shared with Windows | C# client, shared with Windows | Same Swift client as iOS | C++ client generated from the OpenAPI description |
+| **Database** (on the device) | Room for Android, iOS and desktop, DataStore for settings | SQLite (sqflite) | SQLite (Entity Framework Core) | SQLite (Entity Framework Core) | SQLite (skip-sql) | SQLite (Qt SQL) |
+| **File storage** | Shared upload, picker of each system | image_picker | Media picker, file picker | File picker, drag and drop | Media picker (skip-kit) | File window, drag and drop |
+| **Blog and legal pages** | Shared Markdown screens | Markdown widgets | Markdown pages | Markdown pages | Markdown in SwiftUI | Markdown in Qt Quick |
+| **Languages** | Compose resources | ARB files | Resource files (`.resx`) | Resource files (`.resx`) | String Catalog, as on iOS | Qt Linguist (`.ts`) |
+| **AI** | Shared stream, shared states | Streamed over HTTP | Streamed with HttpClient | Streamed with HttpClient | Same stream as iOS | Streamed with Qt Network |
+| **Contact form** | Shared form logic | Form widget | MAUI form | Avalonia form | SwiftUI form | Qt Quick form |
+| **Offline and lite version** | Room copy, Ktor cache | sqflite copy, connectivity_plus | SQLite copy, connectivity check | SQLite copy | SQLite copy | SQLite copy, network information |
 
 </details>
 
@@ -211,14 +283,23 @@ In the other direction, 14 features have no step of their own, because they are 
 | **Animations** | Motion and CSS, off with `prefers-reduced-motion` | SwiftUI, Reduce Motion | SwiftUI, Reduce Motion | Compose, follows the system animation setting | WinUI, follows the system animation setting | libadwaita, follows the system animation setting |
 | **Accessibility** | ARIA, keyboard, automatic checks | VoiceOver, Dynamic Type | VoiceOver, full keyboard access | TalkBack, Compose semantics | Narrator, UI Automation | Orca, GTK accessible roles |
 
-**Cross-platform**
+**Cross-platform, with TypeScript screens**
 
-| Feature | ⚛️ Expo | 🔀 KMP | 🐦 Flutter | 🦀 Tauri |
-| --- | --- | --- | --- | --- |
-| **UI kit** | React Native primitives, Expo UI for native controls | Compose Multiplatform | Widgets and theme | Same React and Tailwind CSS kit as the web |
-| **Notifications** | expo-notifications | Shared schedule, each side shows its own | flutter_local_notifications | Notification plugin, shown by the app itself |
-| **Animations** | Reanimated and its reduced motion setting | Compose animations | Flutter animations, Lottie | Same as the web |
-| **Accessibility** | Labels and roles for VoiceOver and TalkBack | Compose semantics | Semantics widgets | Same as the web |
+| Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
+| --- | --- | --- | --- | --- | --- |
+| **UI kit** | React Native primitives, Expo UI for native controls | Same React and Tailwind CSS kit as the web | Same kit as Expo, plus menus and shortcuts | Same React and Tailwind CSS kit as the web | Same React and Tailwind CSS kit as the web |
+| **Notifications** | expo-notifications | Push and local notification plugins | One small module per system | Electron notifications, shown by the app itself | Notification plugin, shown by the app itself |
+| **Animations** | Reanimated and its reduced motion setting | Same as the web | React Native Animated | Same as the web | Same as the web |
+| **Accessibility** | Labels and roles for VoiceOver and TalkBack | Same as the web | Labels and roles for VoiceOver and Narrator | Same as the web | Same as the web |
+
+**Cross-platform, with their own language**
+
+| Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
+| --- | --- | --- | --- | --- | --- | --- |
+| **UI kit** | Compose Multiplatform | Widgets and theme | MAUI controls | Avalonia themes | SwiftUI, Compose on Android | Qt Quick Controls |
+| **Notifications** | Shared schedule, each side shows its own | flutter_local_notifications | One small native part per system | One small native part per system | skip-notify | Tray messages on the desktop, a native part on the phone |
+| **Animations** | Compose animations | Flutter animations, Lottie | MAUI animations, Lottie | Avalonia animations | SwiftUI animations, Lottie (skip-motion) | Qt Quick animations |
+| **Accessibility** | Compose semantics | Semantics widgets | Semantic properties | Automation peers | SwiftUI labels for VoiceOver and TalkBack | Accessible properties |
 
 </details>
 
@@ -237,17 +318,29 @@ In the other direction, 14 features have no step of their own, because they are 
 | **Performance** | Lighthouse, Web Vitals | Instruments, MetricKit | Instruments | Macrobenchmark, Baseline Profiles | Windows Performance Analyzer | Sysprof |
 | **Delivery** | GitHub Actions, Vercel | TestFlight, App Store | Mac App Store, or notarized download with Sparkle for updates | App bundle, Google Play tracks | MSIX, Microsoft Store, winget | Flatpak, Flathub |
 
-**Cross-platform**
+**Cross-platform, with TypeScript screens**
 
-| Feature | ⚛️ Expo | 🔀 KMP | 🐦 Flutter | 🦀 Tauri |
-| --- | --- | --- | --- | --- |
-| **Analytics** | PostHog React Native | PostHog KMP | PostHog Flutter | PostHog JS |
-| **Feature flags** | OpenFeature | OpenFeature Kotlin (alpha) or PostHog KMP | PostHog Flutter | OpenFeature, as on the web |
-| **Monitoring** | Sentry React Native | Sentry KMP | Sentry Flutter | Sentry for the page, Sentry Rust for the rest |
-| **App tests** | Maestro | Shared Compose UI tests | integration_test | WebdriverIO |
-| **Code quality** | Same tools as the web | ktlint, kotlin.test | flutter_lints, dart format, flutter test | Web tools, plus Clippy and rustfmt |
-| **Performance** | Start-up time and smooth lists | The tools of each system | Flutter DevTools | Web tools, plus start-up time |
-| **Delivery** | EAS Build, Submit and Update | The store of each system | Flutter build, then the store of each system | Tauri bundler and updater plugin |
+| Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
+| --- | --- | --- | --- | --- | --- |
+| **Analytics** | PostHog React Native | PostHog JS | PostHog React Native, to be tested on the desktop | PostHog JS | PostHog JS |
+| **Feature flags** | OpenFeature | OpenFeature, as on the web | OpenFeature | OpenFeature, as on the web | OpenFeature, as on the web |
+| **Monitoring** | Sentry React Native | Sentry Capacitor | Sentry React Native, to be tested on the desktop | Sentry Electron | Sentry for the page, Sentry Rust for the rest |
+| **App tests** | Maestro | Playwright on the pages, Maestro on the phone | Appium | Playwright | WebdriverIO |
+| **Code quality** | Same tools as the web | Same tools as the web | Same tools as the web | Same tools as the web | Web tools, plus Clippy and rustfmt |
+| **Performance** | Start-up time and smooth lists | Web tools, plus start-up time | Start-up time and memory | Web tools, plus memory and start-up time | Web tools, plus start-up time |
+| **Delivery** | EAS Build, Submit and Update | App Store and Google Play | Mac App Store or notarized download, MSIX | Electron Forge, updater on macOS and Windows | Tauri bundler and updater plugin |
+
+**Cross-platform, with their own language**
+
+| Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Analytics** | PostHog KMP | PostHog Flutter | PostHog .NET | PostHog .NET | PostHog (skip-posthog) | PostHog web API |
+| **Feature flags** | OpenFeature Kotlin (alpha) or PostHog KMP | PostHog Flutter | OpenFeature .NET | OpenFeature .NET | PostHog (skip-posthog) | PostHog web API |
+| **Monitoring** | Sentry KMP | Sentry Flutter | Sentry for .NET MAUI | Sentry .NET | Sentry (skip-sentry) | Sentry Native, with its Qt guide |
+| **App tests** | Shared Compose UI tests | integration_test | Appium | Avalonia headless tests | Swift tests run on both systems (SkipUnit) | Qt Test |
+| **Code quality** | ktlint, kotlin.test | flutter_lints, dart format, flutter test | .NET analyzers, dotnet format, MSTest | .NET analyzers, dotnet format, MSTest | swift-format, Swift tests | clang-format, clang-tidy, Qt Test |
+| **Performance** | The tools of each system | Flutter DevTools | dotnet-trace, start-up time | dotnet-trace, start-up time | Instruments, Android Studio profiler | QML Profiler |
+| **Delivery** | The store of each system | Flutter build, then the store of each system | The store of each system | One package per system | App Store and Google Play | Qt deployment tools, one package per system |
 
 On Windows and Linux, the PostHog and OpenFeature versions are made for servers first, so the package has to add what an app needs, such as keeping events while offline.
 
@@ -307,6 +400,33 @@ On Windows and Linux, the PostHog and OpenFeature versions are made for servers 
 - Native code needs a development build: it doesn't run in Expo Go.
 - Expo Modules 2.0 is simpler to write but still in beta, from SDK 59. My projects are on SDK 58, so the packages start with the current version.
 
+#### ⚡ Capacitor
+
+- It puts the web pages in a phone app. Everything that touches the phone goes through a plugin, written in Swift and Kotlin.
+- As with Tauri, the pages must be exported as static files.
+- Version 8 uses the [Swift Package Manager by default](https://ionic.io/blog/announcing-capacitor-8), so its iOS part fits with the other Swift packages.
+
+#### 🖥️ React Native desktop
+
+- Microsoft makes React Native for macOS and Windows. The screens of the Expo packages can be reused, but the Expo modules made for the phone need a replacement.
+- Both follow React Native with a delay: [0.85 for Windows](https://devblogs.microsoft.com/react-native/react-native-windows-v0-85-is-here/) and [0.83 for macOS](https://github.com/microsoft/react-native-macos) at the end of 2026. The packages must work with both versions.
+- There is no Linux version.
+
+#### 🧲 Electron
+
+- The app ships its own browser, so the screens look the same on every computer. In exchange, it is heavier than Tauri.
+- That browser has to be kept up to date: a major version comes out about every eight weeks, and only [the latest three](https://endoflife.date/electron) are supported.
+- The pages must stay separate from the code that touches the system, as the [security guide](https://electronjs.org/docs/latest/tutorial/security) asks.
+- The built-in updater works on [macOS and Windows](https://electronjs.org/docs/latest/api/auto-updater). On Linux, updates go through Flatpak.
+
+#### 🦀 Tauri
+
+- The app shows the web screens in the web view that the system already has, so it doesn't ship a browser. That view isn't the same everywhere (Chromium on Windows, WebKit on macOS and Linux), so each system has to be tested.
+- The screens must be [exported as static files](https://v2.tauri.app/start/frontend/nextjs/): a Next.js page that needs its server doesn't work inside the app, and calls the API instead.
+- Everything that touches the system is written in Rust, as a plugin. This Rust code can be shared with the native Linux packages.
+- The app only gets the permissions it declares, plugin by plugin.
+- Tauri also makes iOS and Android apps, but [some plugins are missing there](https://github.com/tauri-apps/plugins-workspace), so the phone stays on Expo.
+
 #### 🔀 Kotlin Multiplatform
 
 - Common code goes in `commonMain`. What differs is declared with `expect` and written on each side with `actual`.
@@ -321,13 +441,27 @@ On Windows and Linux, the PostHog and OpenFeature versions are made for servers 
 - System features go through plugins, written in the language of each system.
 - Most of the code to extract is already in Binko.
 
-#### 🦀 Tauri
+#### 🔷 .NET MAUI
 
-- The app shows the web screens in the web view that the system already has, so it doesn't ship a browser. That view isn't the same everywhere (Chromium on Windows, WebKit on macOS and Linux), so each system has to be tested.
-- The screens must be [exported as static files](https://v2.tauri.app/start/frontend/nextjs/): a Next.js page that needs its server doesn't work inside the app, and calls the API instead.
-- Everything that touches the system is written in Rust, as a plugin. This Rust code can be shared with the native Linux packages.
-- The app only gets the permissions it declares, plugin by plugin.
-- Tauri also makes iOS and Android apps, but [some plugins are missing there](https://github.com/tauri-apps/plugins-workspace), so the phone stays on Expo.
+- It uses the native controls of each system: iOS, Android, macOS and Windows.
+- Linux isn't supported by Microsoft. Avalonia is preparing [a version for Linux and the browser](https://avaloniaui.net/blog/maui-avalonia-preview-1), still in preview.
+- The logic is shared with the Windows package, because both are in C#.
+
+#### 🏝️ Avalonia
+
+- It draws its own controls, so an app looks the same everywhere, and it covers [the six systems](https://docs.avaloniaui.net/docs/supported-platforms), Linux included.
+- It also shares its C# logic with the Windows package.
+
+#### ⏭️ Skip
+
+- It turns the iOS package into an Android app: SwiftUI screens are shown with Jetpack Compose. It has been [free and open source](https://www.infoq.com/news/2026/01/swift-skip-open-sourced) since January 2026.
+- It only accepts Swift packages, and fits new apps better than existing ones.
+- PostHog, Sentry, RevenueCat and Lottie already have [their module](https://skip.dev/docs/modules/).
+
+#### 🧩 Qt
+
+- It suits apps written in C++ and devices such as screens in a car or a machine.
+- The free licence asks for [conditions that some app stores may not allow](https://www.qt.io/development/open-source-lgpl-obligations), so a closed app on the phone may need the paid licence.
 
 ## Planned structure
 
@@ -337,7 +471,7 @@ One folder per feature, and inside it one folder per platform.
 electron-cli/
 ├── cli/                  the command that adds a feature to a project
 ├── tokens/               colours, type and spacing, exported for each platform
-├── translations/         one source, exported to JSON, .xcstrings, strings.xml, ARB, .resw and .po
+├── translations/         one source, exported to JSON, .xcstrings, strings.xml, ARB, .resw, .resx, .po and .ts
 ├── templates/            outlines of the Drive and Docs documents
 └── packages/
     └── auth/             one folder per feature
@@ -350,10 +484,18 @@ electron-cli/
         ├── windows/
         ├── linux/
         │
-        ├── expo/         cross-platform
-        ├── kmp/
+        ├── expo/         cross-platform, TypeScript screens
+        ├── capacitor/
+        ├── rn-desktop/
+        ├── electron/
+        ├── tauri/
+        │
+        ├── kmp/          cross-platform, own language
         ├── flutter/
-        └── tauri/
+        ├── maui/
+        ├── avalonia/
+        ├── skip/
+        └── qt/
 ```
 
 What the command could look like:
@@ -370,30 +512,38 @@ Each platform folder is a package for its own build tool. One file at the root o
 
 | Tool | File at the root | Folders it takes |
 | --- | --- | --- |
-| **pnpm** | `pnpm-workspace.yaml` | `packages/*/{contract,server,web,expo,tauri}` |
-| **Swift Package Manager** | `Package.swift` | `packages/*/apple`, one target per folder |
+| **pnpm** | `pnpm-workspace.yaml` | `packages/*/{contract,server,web,expo,capacitor,rn-desktop,electron,tauri}` |
+| **Swift Package Manager** | `Package.swift` | `packages/*/{apple,skip}`, one target per folder |
 | **Gradle** | `settings.gradle.kts` | `packages/*/{android,kmp}` |
-| **.NET** | `electron-cli.slnx` | `packages/*/windows` |
+| **.NET** | `electron-cli.slnx` | `packages/*/{windows,maui,avalonia}` |
 | **Cargo** | `Cargo.toml` | `packages/*/{linux,tauri}` |
 | **Dart** (3.11 or later) | `pubspec.yaml` | `packages/*/flutter` |
+| **CMake** | `CMakeLists.txt` | `packages/*/qt` |
 
 - **A folder can use** the contract of its feature, and the same platform in another feature: `billing/web` uses `auth/web`.
-- **Four bridges between platforms** are allowed: `android` uses `kmp`, `tauri` uses `web`, `tauri` and `linux` share their Rust code, and `expo` can call Swift and Kotlin code.
+- **A few bridges between platforms** are allowed, so nothing is written twice:
+  - `tauri`, `electron` and `capacitor` use `web`
+  - `rn-desktop` uses `expo`
+  - `android` uses `kmp`
+  - `skip` uses `apple`
+  - `maui` and `avalonia` share their C# code with `windows`
+  - `tauri` shares its Rust code with `linux`
 - **The contract is written once** as an OpenAPI description, and each language gets its types from it.
 - **Swift is the strict one:** its targets [can't leave the package folder](https://developer.apple.com/documentation/packagedescription/target/path), so `Package.swift` has to stay at the root.
 - **Three machines are needed:** a Mac for iOS and macOS, Windows for WinUI, and Linux for the rest.
 
-✅ Tried on 31 December 2026 with two small sample features, without screens: pnpm, Gradle, .NET, Cargo and Dart each built `billing` on top of `auth` across the folders. Swift Package Manager is still to try on a Mac.
+✅ Tried on 31 December 2026 with two small sample features, almost without screens: pnpm, Gradle, .NET (Avalonia included), Cargo, Dart and CMake each built `billing` on top of `auth` across the folders. Swift Package Manager, which also builds Skip, is still to try on a Mac.
 
 ## Order of work
 
-1. **Contracts, tokens and translations**, because every platform depends on them. The API also has to publish an OpenAPI description, so the Swift, Kotlin, Dart, C# and Rust clients can be generated.
+1. **Contracts, tokens and translations**, because every platform depends on them. The API also has to publish an OpenAPI description, so the Swift, Kotlin, Dart, C#, Rust and C++ clients can be generated.
 2. **Extract what exists**, starting with Code quality because every package uses it: the web and Expo packages of Recursive, Singularity and Wellbeing, then the Flutter code of Binko.
 3. **Sign-in, Billing and Notifications** in Swift and Kotlin Multiplatform: the three features that differ the most from one system to another.
 4. **UI kit** in SwiftUI and Compose.
 5. **The desktop**: Tauri first, because it reuses the web packages, then macOS, starting from Scheduler.
 6. **Windows, then Linux**: UI kit, Sign-in and Billing first.
 7. **The other features**, then the command line.
+8. **On demand**: Capacitor, React Native desktop, Electron, .NET MAUI, Avalonia, Skip and Qt. None of my projects uses them yet, so each one starts with the first project that needs it.
 
 ## Licence
 
