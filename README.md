@@ -183,14 +183,14 @@ My [GitHub profile](https://github.com/YohannDCz#project-status) follows each pr
 | 🧭 **Drive** | | | The seven documents: templates |
 | 📚 **Docs** | Legal notice, Privacy policy, Terms, Cookie policy: **Blog and legal pages** | | README, Setup, Architecture, License: templates<br>Linear: by hand |
 | 🎨 **Design** | Design system, Empty states, Responsive, Theming: **UI kit**<br>Tokens: the `tokens` folder | Animations: **Animations** | User flow, Mockups, Store visuals: made in Figma |
-| 🌍 **Diversity** | i18n, RTL, Local formats: **Languages** | A11y, Large text: **Accessibility**<br>Reduced motion: **Animations**<br>Old devices: **Performance**<br>Low connection: **Offline and lite version** | |
+| 🌍 **Diversity** | i18n, RTL, Local formats: **Languages**<br>Compatibility: **App tests** | A11y, Large text: **Accessibility**<br>Reduced motion: **Animations**<br>Low connection: **Offline and lite version** | |
 | 🛠️ **Develop** | Features: the 10 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Scheduled: **Scheduled jobs**<br>Lint & types, Unit, Integration, Coverage, Security, Updates: **Code quality** | |
 | ✨ **Differentiate** | AI features: **AI**<br>Shortcuts: **UI kit**<br>Newsletter: **Email** | Performance: **Performance**<br>SEO: **SEO and sharing**<br>Offline, Lite version: **Offline and lite version** | Refactoring: by hand |
 | 🗄️ **Database** | Schema, Migrations, Seeds, Database rules, Populate, Export & delete: **Database**<br>Hosted, Backups: **Neon connection** | | |
 | 🚀 **Deploy** | Monitoring, Status: **Monitoring**<br>Feedback: **Contact form**<br>Maintenance: **Feature flags** | Build, CI, Stores, Rollback: **Delivery** | Hosting, Domain: set for each project |
 
-- **30 steps** were already covered by the 21 shared features. Some packages still have to grow for it: an import of real content and a data export in Database, shortcuts in UI kit, a newsletter in Email, and a maintenance page in Feature flags. The legal pages come with a structure to fill in, and each project writes its own text.
-- **21 steps** had no package. Eight new ones cover them, which makes **29 packages**.
+- **31 steps** were already covered by the 21 shared features. Some packages still have to grow for it: an import of real content and a data export in Database, shortcuts in UI kit, a newsletter in Email, runs on earlier system and browser versions in App tests, and a maintenance page in Feature flags. The legal pages come with a structure to fill in, and each project writes its own text.
+- **20 steps** had no package. Eight new ones cover them, which makes **29 packages**.
 - **11 steps** are documents, so the command creates them from templates.
 - **7 steps** stay by hand.
 
