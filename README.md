@@ -1,6 +1,6 @@
 # electron-cli
 
-The [shared features](https://github.com/YohannDCz#shared-features) of my projects, turned into packages, with a native version for each platform. Seven more packages cover the rest of a project's life, from the animations to the stores.
+The [shared features](https://github.com/YohannDCz#shared-features) of my projects, turned into packages, with a native version for each platform. Eight more packages cover the rest of a project's life, from the animations to the stores.
 
 🚧 **In creation.** This repository holds only this README for now: the list of packages to build, platform by platform. The goal is one command that adds a feature to a project, in the version made for its platform.
 
@@ -104,10 +104,11 @@ Despite its name, electron-cli isn't tied to the Electron framework, which is on
 | **Offline and lite version** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **SEO and sharing** 🆕 | ➖ | 🟡 | ➖ | ➖ | ➖ | ➖ | ➖ |
+| **Scheduled jobs** 🆕 | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
 | **Code quality** 🆕 | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Delivery** 🆕 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
-iOS and macOS share the same logic, but each has its own screens. On macOS, AI, the UI kit and part of the accessibility are already built inside Scheduler.
+iOS and macOS share the same logic, but each has its own screens. On macOS, AI, the UI kit and part of the accessibility are already built inside Scheduler, and so is an hourly refresh.
 
 ### Cross-platform
 
@@ -138,6 +139,7 @@ They all use the same server packages as the native versions.
 | **Accessibility** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Offline and lite version** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Scheduled jobs** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Code quality** 🆕 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Delivery** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 
@@ -166,6 +168,7 @@ They all use the same server packages as the native versions.
 | **Accessibility** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Offline and lite version** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Scheduled jobs** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Code quality** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Delivery** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 
@@ -173,25 +176,25 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 
 ## Checked against the eight phases
 
-My [GitHub profile](https://github.com/YohannDCz#project-status) follows each project through eight phases and 50 steps. Each step should be served by a package, a template, or nothing on purpose.
+My [GitHub profile](https://github.com/YohannDCz#project-status) follows each project through eight phases and 55 steps. Each step should be served by a package, a template, or nothing on purpose.
 
 | Phase | Already covered | New package | Not a package |
 | --- | --- | --- | --- |
 | 🧭 **Drive** | | | The seven documents: templates |
-| 📚 **Docs** | | | README, Setup, Architecture, License: templates<br>Linear: by hand |
+| 📚 **Docs** | Legal notice, Privacy policy, Terms, Cookie policy: **Blog and legal pages** | | README, Setup, Architecture, License: templates<br>Linear: by hand |
 | 🎨 **Design** | UI kit, Design system, Responsive, Theming: **UI kit**<br>Tokens: the `tokens` folder | Animations: **Animations** | Mockups: made in Figma |
 | 🌍 **Diversity** | i18n, RTL, Local formats: **Languages** | A11y: **Accessibility**<br>Reduced motion: **Animations**<br>Low connection: **Offline and lite version** | |
-| 🛠️ **Develop** | Code: the 14 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Lint & types, Unit, Integration, Coverage: **Code quality** | |
+| 🛠️ **Develop** | Features: the 13 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Scheduled: **Scheduled jobs**<br>Lint & types, Unit, Integration, Coverage: **Code quality** | |
 | ✨ **Differentiate** | AI features: **AI** | Performance: **Performance**<br>SEO: **SEO and sharing**<br>Offline, Lite version: **Offline and lite version** | Refactoring: by hand |
 | 🗄️ **Database** | Schema, Migrations, Seeds, Access rules, Populate: **Database**<br>Hosted: **Neon connection** | | |
 | 🚀 **Deploy** | Monitoring: **Monitoring** | Build, CI, Stores: **Delivery** | Hosting, Domain: set for each project |
 
-- **19 steps** were already covered by the 21 shared features. For Populate, the Database package still needs an import of real content.
-- **15 steps** had no package. Seven new ones cover them, which makes **28 packages**.
+- **23 steps** were already covered by the 21 shared features. For Populate, the Database package still needs an import of real content. The legal pages come with a structure to fill in, and each project writes its own text.
+- **16 steps** had no package. Eight new ones cover them, which makes **29 packages**.
 - **11 steps** are documents, so the command creates them from templates.
 - **5 steps** stay by hand.
 
-In the other direction, 14 features have no step of their own, because they are the code of the app itself: Sign-in, Organizations, Billing, Admin panel, API, Email, File storage, Blog and legal pages, Analytics, Feature flags, Onboarding and paywall, Notifications, Waitlist and Contact form.
+In the other direction, 13 features have no step of their own, because they are the code of the app itself: Sign-in, Organizations, Billing, Admin panel, API, Email, File storage, Analytics, Feature flags, Onboarding and paywall, Notifications, Waitlist and Contact form.
 
 ## How each feature is built, platform by platform
 
@@ -228,7 +231,7 @@ In the other direction, 14 features have no step of their own, because they are 
 </details>
 
 <details>
-<summary><b>🗂️ Data and content</b>: API, Database, File storage, Blog and legal pages, Languages, AI, Contact form, Offline and lite version</summary>
+<summary><b>🗂️ Data and content</b>: API, Database, File storage, Blog and legal pages, Languages, AI, Contact form, Offline and lite version, Scheduled jobs</summary>
 
 **Native**
 
@@ -242,6 +245,7 @@ In the other direction, 14 features have no step of their own, because they are 
 | **AI** | Vercel AI SDK, streamed chat | Streamed with URLSession | Streamed with URLSession | Streamed with Ktor | Streamed with HttpClient | Streamed over HTTP |
 | **Contact form** | Page | SwiftUI form | SwiftUI form | Compose form | WinUI form | libadwaita form |
 | **Offline and lite version** | Service worker, lighter pages when the browser asks to save data | SwiftData copy, Low Data Mode | SwiftData copy, Low Data Mode | Room copy, WorkManager, Data Saver | SQLite copy, metered connections | SQLite copy, metered connections |
+| **Scheduled jobs** | Daily jobs on the server (Vercel Cron), pages refreshed on a timer | BackgroundTasks | NSBackgroundActivityScheduler | WorkManager | Background tasks of the Windows App SDK | Timer while the app is open |
 
 **Cross-platform, with TypeScript screens**
 
@@ -255,6 +259,7 @@ In the other direction, 14 features have no step of their own, because they are 
 | **AI** | Same AI SDK hooks | Same AI SDK hooks as the web | Same AI SDK hooks as the web | Same AI SDK hooks as the web | Same AI SDK hooks as the web |
 | **Contact form** | Screen | Web form | Same screen as Expo | Web form | Web form |
 | **Offline and lite version** | SQLite copy, expo-network | SQLite plugin, network plugin | SQLite copy | SQLite copy, lighter web pages | SQL plugin, lighter web pages |
+| **Scheduled jobs** | expo-background-task | Background Runner plugin | Timer while the app is open | Timer in the main process | Timer on the Rust side |
 
 **Cross-platform, with their own language**
 
@@ -268,6 +273,7 @@ In the other direction, 14 features have no step of their own, because they are 
 | **AI** | Shared stream, shared states | Streamed over HTTP | Streamed with HttpClient | Streamed with HttpClient | Same stream as iOS | Streamed with Qt Network |
 | **Contact form** | Shared form logic | Form widget | MAUI form | Avalonia form | SwiftUI form | Qt Quick form |
 | **Offline and lite version** | Room copy, Ktor cache | sqflite copy, connectivity_plus | SQLite copy, connectivity check | SQLite copy | SQLite copy | SQLite copy, network information |
+| **Scheduled jobs** | WorkManager and BackgroundTasks behind one shared interface | workmanager | System scheduler of each platform | Timer while the app is open | BackgroundTasks on iOS, WorkManager on Android | Timer while the app is open |
 
 </details>
 
