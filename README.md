@@ -1,4 +1,4 @@
-# electron-cli
+# StarterPack
 
 The [shared features](https://github.com/YohannDCz#shared-features) of my projects, turned into packages, with a native version for each platform. Fifteen more packages serve the steps of the [D9 system](https://github.com/YohannDCz/YohannDCz/tree/main/d9), from the database to the stores.
 
@@ -57,7 +57,7 @@ The [shared features](https://github.com/YohannDCz#shared-features) of my projec
 | ⏭️ **Skip** | Swift | iOS, Android | SwiftUI, shown with Jetpack Compose on Android | Swift package | None yet |
 | 🧩 **Qt** | C++, QML | Windows, macOS, Linux, iOS, Android, web | Qt Quick, drawn by the framework | CMake library | None yet |
 
-Despite its name, electron-cli isn't tied to the Electron framework, which is one target among the others.
+The Electron framework is one target among the others.
 
 ### Which one for which app?
 
@@ -518,7 +518,7 @@ On Windows and Linux, the PostHog and OpenFeature versions are made for servers 
 One folder per feature, and inside it one folder per platform.
 
 ```
-electron-cli/
+starterpack/
 ├── cli/                  the command that adds a feature to a project
 ├── tokens/               colours, type and spacing, exported for each platform
 ├── translations/         one source, exported to JSON, .xcstrings, strings.xml, ARB, .resw, .resx, .po and .ts
@@ -551,9 +551,9 @@ electron-cli/
 What the command could look like:
 
 ```bash
-electron-cli add auth --platform ios macos
-electron-cli add billing notifications --platform kmp
-electron-cli build auth --platform tauri
+starterpack add auth --platform ios macos
+starterpack add billing notifications --platform kmp
+starterpack build auth --platform tauri
 ```
 
 ## Building across the folders
@@ -565,7 +565,7 @@ Each platform folder is a package for its own build tool. One file at the root o
 | **pnpm** | `pnpm-workspace.yaml` | `packages/*/{contract,server,web,expo,capacitor,rn-desktop,electron,tauri}` |
 | **Swift Package Manager** | `Package.swift` | `packages/*/{apple,skip}`, one target per folder |
 | **Gradle** | `settings.gradle.kts` | `packages/*/{android,kmp}` |
-| **.NET** | `electron-cli.slnx` | `packages/*/{windows,maui,avalonia}` |
+| **.NET** | `starterpack.slnx` | `packages/*/{windows,maui,avalonia}` |
 | **Cargo** | `Cargo.toml` | `packages/*/{linux,tauri}` |
 | **Dart** (3.11 or later) | `pubspec.yaml` | `packages/*/flutter` |
 | **CMake** | `CMakeLists.txt` | `packages/*/qt` |
