@@ -176,25 +176,25 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 
 ## Checked against the eight phases
 
-My [GitHub profile](https://github.com/YohannDCz#project-status) follows each project through eight phases and 55 steps. Each step should be served by a package, a template, or nothing on purpose.
+My [GitHub profile](https://github.com/YohannDCz#project-status) follows each project through eight phases and 69 steps. Each step should be served by a package, a template, or nothing on purpose.
 
 | Phase | Already covered | New package | Not a package |
 | --- | --- | --- | --- |
 | 🧭 **Drive** | | | The seven documents: templates |
 | 📚 **Docs** | Legal notice, Privacy policy, Terms, Cookie policy: **Blog and legal pages** | | README, Setup, Architecture, License: templates<br>Linear: by hand |
-| 🎨 **Design** | UI kit, Design system, Responsive, Theming: **UI kit**<br>Tokens: the `tokens` folder | Animations: **Animations** | Mockups: made in Figma |
-| 🌍 **Diversity** | i18n, RTL, Local formats: **Languages** | A11y: **Accessibility**<br>Reduced motion: **Animations**<br>Low connection: **Offline and lite version** | |
-| 🛠️ **Develop** | Features: the 13 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Scheduled: **Scheduled jobs**<br>Lint & types, Unit, Integration, Coverage: **Code quality** | |
-| ✨ **Differentiate** | AI features: **AI** | Performance: **Performance**<br>SEO: **SEO and sharing**<br>Offline, Lite version: **Offline and lite version** | Refactoring: by hand |
-| 🗄️ **Database** | Schema, Migrations, Seeds, Access rules, Populate: **Database**<br>Hosted: **Neon connection** | | |
-| 🚀 **Deploy** | Monitoring: **Monitoring** | Build, CI, Stores: **Delivery** | Hosting, Domain: set for each project |
+| 🎨 **Design** | Design system, Empty states, Responsive, Theming: **UI kit**<br>Tokens: the `tokens` folder | Animations: **Animations** | User flow, Mockups, Store visuals: made in Figma |
+| 🌍 **Diversity** | i18n, RTL, Local formats: **Languages** | A11y, Large text: **Accessibility**<br>Reduced motion: **Animations**<br>Old devices: **Performance**<br>Low connection: **Offline and lite version** | |
+| 🛠️ **Develop** | Features: the 10 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Scheduled: **Scheduled jobs**<br>Lint & types, Unit, Integration, Coverage, Security, Updates: **Code quality** | |
+| ✨ **Differentiate** | AI features: **AI**<br>Shortcuts: **UI kit**<br>Newsletter: **Email** | Performance: **Performance**<br>SEO: **SEO and sharing**<br>Offline, Lite version: **Offline and lite version** | Refactoring: by hand |
+| 🗄️ **Database** | Schema, Migrations, Seeds, Database rules, Populate, Export & delete: **Database**<br>Hosted, Backups: **Neon connection** | | |
+| 🚀 **Deploy** | Monitoring, Status: **Monitoring**<br>Feedback: **Contact form**<br>Maintenance: **Feature flags** | Build, CI, Stores, Rollback: **Delivery** | Hosting, Domain: set for each project |
 
-- **23 steps** were already covered by the 21 shared features. For Populate, the Database package still needs an import of real content. The legal pages come with a structure to fill in, and each project writes its own text.
-- **16 steps** had no package. Eight new ones cover them, which makes **29 packages**.
+- **30 steps** were already covered by the 21 shared features. Some packages still have to grow for it: an import of real content and a data export in Database, shortcuts in UI kit, a newsletter in Email, and a maintenance page in Feature flags. The legal pages come with a structure to fill in, and each project writes its own text.
+- **21 steps** had no package. Eight new ones cover them, which makes **29 packages**.
 - **11 steps** are documents, so the command creates them from templates.
-- **5 steps** stay by hand.
+- **7 steps** stay by hand.
 
-In the other direction, 13 features have no step of their own, because they are the code of the app itself: Sign-in, Organizations, Billing, Admin panel, API, Email, File storage, Analytics, Feature flags, Onboarding and paywall, Notifications, Waitlist and Contact form.
+In the other direction, 10 features have no step of their own, because they are the code of the app itself: Sign-in, Organizations, Billing, Admin panel, API, File storage, Analytics, Onboarding and paywall, Notifications and Waitlist.
 
 ## How each feature is built, platform by platform
 
