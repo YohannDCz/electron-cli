@@ -74,39 +74,46 @@ Despite its name, electron-cli isn't tied to the Electron framework, which is on
 
 ✅ already a package in one of my projects · 🟡 built inside an app, to extract · ⬜ to create · ➖ not needed on this platform · 🆕 added after the [check against the eight phases](#checked-against-the-eight-phases)
 
+The packages are grouped by type, in the order I build them.
+
 ### Native
 
 | Feature | Server | 🌐 Web | 🍎 iOS | 💻 macOS | 🤖 Android | 🪟 Windows | 🐧 Linux |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Sign-in** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Organizations** | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Billing** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Admin panel** | ✅ | 🟡 | ➖ | ➖ | ➖ | ➖ | ➖ |
-| **AI** | ✅ | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
-| **API** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 🧱 **1. Foundations** | | | | | | | |
+| **Code quality** 🆕 | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Database** | ✅ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Neon connection** | ✅ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| **API** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **UI kit** | ➖ | ✅ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Languages** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 👤 **2. Accounts** | | | | | | | |
 | **Email** | ✅ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| **Sign-in** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Organizations** | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Admin panel** | ✅ | 🟡 | ➖ | ➖ | ➖ | ➖ | ➖ |
+| 🗂️ **3. Content and contact** | | | | | | | |
 | **File storage** | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Blog and legal pages** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Languages** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Analytics** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Feature flags** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Monitoring** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **UI kit** | ➖ | ✅ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Onboarding and paywall** | ➖ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Notifications** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Waitlist** | 🟡 | 🟡 | ➖ | ➖ | ➖ | ➖ | ➖ |
 | **Contact form** | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **App tests** | ➖ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Animations** 🆕 | ➖ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Notifications** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Scheduled jobs** 🆕 | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| **AI** | ✅ | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| 🔍 **4. Quality** | | | | | | | |
 | **Accessibility** 🆕 | ➖ | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Animations** 🆕 | ➖ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Offline and lite version** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **App tests** | ➖ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Monitoring** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Feature flags** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Analytics** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 🚀 **5. Launch and growth** | | | | | | | |
 | **SEO and sharing** 🆕 | ➖ | 🟡 | ➖ | ➖ | ➖ | ➖ | ➖ |
-| **Scheduled jobs** 🆕 | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Code quality** 🆕 | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Delivery** 🆕 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Waitlist** | 🟡 | 🟡 | ➖ | ➖ | ➖ | ➖ | ➖ |
+| **Billing** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Onboarding and paywall** | ➖ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
 iOS and macOS share the same logic, but each has its own screens. On macOS, AI, the UI kit and part of the accessibility are already built inside Scheduler, and so is an hourly refresh.
 
@@ -118,59 +125,69 @@ They all use the same server packages as the native versions.
 
 | Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
 | --- | :---: | :---: | :---: | :---: | :---: |
+| 🧱 **1. Foundations** | | | | | |
+| **Code quality** 🆕 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Database** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **API** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **UI kit** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Languages** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 👤 **2. Accounts** | | | | | |
 | **Sign-in** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Organizations** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Billing** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **AI** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
-| **API** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Database** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| 🗂️ **3. Content and contact** | | | | | |
 | **File storage** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Blog and legal pages** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Languages** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Analytics** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Feature flags** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Monitoring** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **UI kit** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Onboarding and paywall** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Notifications** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Contact form** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **App tests** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Animations** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Notifications** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Scheduled jobs** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **AI** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| 🔍 **4. Quality** | | | | | |
 | **Accessibility** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Animations** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Offline and lite version** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Scheduled jobs** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Code quality** 🆕 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **App tests** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Monitoring** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Feature flags** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Analytics** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 🚀 **5. Launch and growth** | | | | | |
 | **Delivery** 🆕 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Billing** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Onboarding and paywall** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 
 **With their own language**
 
 | Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 🧱 **1. Foundations** | | | | | | |
+| **Code quality** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Database** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **API** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **UI kit** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Languages** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| 👤 **2. Accounts** | | | | | | |
 | **Sign-in** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Organizations** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Billing** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
-| **AI** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
-| **API** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Database** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| 🗂️ **3. Content and contact** | | | | | | |
 | **File storage** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Blog and legal pages** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Languages** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Analytics** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Feature flags** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Monitoring** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **UI kit** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Onboarding and paywall** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Notifications** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Contact form** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **App tests** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Animations** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Notifications** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Scheduled jobs** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **AI** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| 🔍 **4. Quality** | | | | | | |
 | **Accessibility** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Animations** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Offline and lite version** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Performance** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Scheduled jobs** 🆕 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| **Code quality** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **App tests** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Monitoring** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Feature flags** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Analytics** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 🚀 **5. Launch and growth** | | | | | | |
 | **Delivery** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Billing** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Onboarding and paywall** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 
 On the phone and desktop side, **Database** means the storage on the device. **App tests** is the "Browser tests" feature, extended to apps.
 
@@ -199,7 +216,42 @@ In the other direction, 10 features have no step of their own, because they are 
 ## How each feature is built, platform by platform
 
 <details open>
-<summary><b>👤 Accounts and money</b>: Sign-in, Organizations, Billing, Onboarding and paywall</summary>
+<summary><b>🧱 1. Foundations</b>: Code quality, Database, API, UI kit, Languages</summary>
+
+**Native**
+
+| Feature | 🌐 Web | 🍎 iOS | 💻 macOS | 🤖 Android | 🪟 Windows | 🐧 Linux |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Code quality** | oxlint, oxfmt, TypeScript, Vitest | swift-format, Swift Testing | swift-format, Swift Testing | Android Lint, ktlint, JUnit | .NET analyzers, dotnet format, MSTest | Clippy, rustfmt, cargo test |
+| **Database** (on the device) | ➖ | SwiftData | SwiftData | Room, DataStore | SQLite (Entity Framework Core) | SQLite (rusqlite) |
+| **API** | Hono typed client | Client generated by Swift OpenAPI Generator | Same generated client as iOS | Uses the KMP client | C# client generated from the OpenAPI description | Rust client generated from the OpenAPI description |
+| **UI kit** | React, Tailwind CSS | SwiftUI | SwiftUI, AppKit where needed | Compose, Material 3 | WinUI 3, Fluent Design | GTK 4, libadwaita |
+| **Languages** | JSON (i18next) | String Catalog (`.xcstrings`) | String Catalog (`.xcstrings`) | `strings.xml` | Resource files (`.resw`) | gettext (`.po`) |
+
+**Cross-platform, with TypeScript screens**
+
+| Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
+| --- | --- | --- | --- | --- | --- |
+| **Code quality** | Same tools as the web | Same tools as the web | Same tools as the web | Same tools as the web | Web tools, plus Clippy and rustfmt |
+| **Database** (on the device) | SQLite (expo-sqlite) | SQLite plugin | SQLite module | SQLite (better-sqlite3) | SQLite (SQL plugin) |
+| **API** | Same typed client | Same typed client as the web | Same typed client as the web | Same typed client as the web | Same typed client as the web |
+| **UI kit** | React Native primitives, Expo UI for native controls | Same React and Tailwind CSS kit as the web | Same kit as Expo, plus menus and shortcuts | Same React and Tailwind CSS kit as the web | Same React and Tailwind CSS kit as the web |
+| **Languages** | JSON (i18next) | Same JSON as the web | JSON (i18next) | Same JSON as the web | Same JSON as the web |
+
+**Cross-platform, with their own language**
+
+| Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Code quality** | ktlint, kotlin.test | flutter_lints, dart format, flutter test | .NET analyzers, dotnet format, MSTest | .NET analyzers, dotnet format, MSTest | swift-format, Swift tests | clang-format, clang-tidy, Qt Test |
+| **Database** (on the device) | Room for Android, iOS and desktop, DataStore for settings | SQLite (sqflite) | SQLite (Entity Framework Core) | SQLite (Entity Framework Core) | SQLite (skip-sql) | SQLite (Qt SQL) |
+| **API** | Ktor client | Generated Dart client | C# client, shared with Windows | C# client, shared with Windows | Same Swift client as iOS | C++ client generated from the OpenAPI description |
+| **UI kit** | Compose Multiplatform | Widgets and theme | MAUI controls | Avalonia themes | SwiftUI, Compose on Android | Qt Quick Controls |
+| **Languages** | Compose resources | ARB files | Resource files (`.resx`) | Resource files (`.resx`) | String Catalog, as on iOS | Qt Linguist (`.ts`) |
+
+</details>
+
+<details>
+<summary><b>👤 2. Accounts</b>: Sign-in, Organizations</summary>
 
 **Native**
 
@@ -207,8 +259,6 @@ In the other direction, 10 features have no step of their own, because they are 
 | --- | --- | --- | --- | --- | --- | --- |
 | **Sign-in** | Better Auth, passkeys in the browser (WebAuthn), session in a cookie | Sign in with Apple and passkeys, session in the Keychain | Passkeys (AuthenticationServices), Sign in with Apple in the Mac App Store version, session in the Keychain | Credential Manager: passkeys, Google and passwords in one sheet, session encrypted with the Keystore | Passkeys with Windows Hello (WebAuthn), Google and Apple in the browser, session in the Credential Locker | In the browser, then back to the app by a link, session in the system keyring (Secret Service) |
 | **Organizations** | Pages, invitation by link | SwiftUI screens, Universal Links | SwiftUI windows, Universal Links | Compose screens, App Links | WinUI pages, invitation opened by an app link | libadwaita pages, invitation opened by an app link |
-| **Billing** | Stripe Checkout | StoreKit 2 | StoreKit 2 in the Mac App Store, Stripe Checkout for a direct download | Google Play Billing Library | Stripe Checkout in the browser, or Microsoft Store purchases | Stripe Checkout in the browser |
-| **Onboarding and paywall** | ➖ | SwiftUI pages, StoreKit views | Welcome window, StoreKit views | Compose pager | WinUI pages | libadwaita carousel |
 
 **Cross-platform, with TypeScript screens**
 
@@ -216,8 +266,6 @@ In the other direction, 10 features have no step of their own, because they are 
 | --- | --- | --- | --- | --- | --- |
 | **Sign-in** | Better Auth for Expo, Apple and Google modules, session in SecureStore | Apple, Google and passkey plugins, session in secure storage | In the browser, session in the Keychain or the Credential Locker | In the browser, then back to the app by a link, session encrypted by safeStorage | In the browser, then back to the app by a link (deep-link plugin), session in the system keyring |
 | **Organizations** | Screens, invitation opened by a deep link | Web pages, invitation opened by a link | Same screens as Expo, app links | Web pages, invitation opened by a link | Web pages, invitation opened by a link |
-| **Billing** | RevenueCat or Superwall | RevenueCat | Stripe Checkout in the browser | Stripe Checkout in the browser | Stripe Checkout in the browser |
-| **Onboarding and paywall** | Expo Router steps | Web pages, RevenueCat paywalls | Same steps as Expo | Web pages | Web pages |
 
 **Cross-platform, with their own language**
 
@@ -225,130 +273,119 @@ In the other direction, 10 features have no step of their own, because they are 
 | --- | --- | --- | --- | --- | --- | --- |
 | **Sign-in** | Shared session logic, each side calls its own system sheet | Apple and Google plugins, session in secure storage | Passkeys (.NET 11), WebAuthenticator, session in SecureStorage | In the browser, then back to the app by a link, session in the keychain of each system | Same Swift code as iOS, Android side by skip-authentication-services and skip-keychain | In the browser (Qt Network Authorization), session in the keychain of each system |
 | **Organizations** | Shared logic, Compose Multiplatform screens | Widgets, deep links | MAUI pages, app links | Avalonia pages, app links | Same SwiftUI screens as iOS, App Links | Qt Quick pages, app links |
-| **Billing** | RevenueCat for Android and iOS, Stripe on desktop | RevenueCat | Store library of each phone, Stripe Checkout on Windows | Stripe Checkout in the browser on the desktop | RevenueCat (skip-revenue) | Stripe Checkout in the browser on the desktop |
-| **Onboarding and paywall** | Shared steps, RevenueCat paywalls | Page view | Carousel | Carousel | Same SwiftUI pages as iOS | Swipe view |
 
 </details>
 
 <details>
-<summary><b>🗂️ Data and content</b>: API, Database, File storage, Blog and legal pages, Languages, AI, Contact form, Offline and lite version, Scheduled jobs</summary>
+<summary><b>🗂️ 3. Content and contact</b>: File storage, Blog and legal pages, Contact form, Notifications, Scheduled jobs, AI</summary>
 
 **Native**
 
 | Feature | 🌐 Web | 🍎 iOS | 💻 macOS | 🤖 Android | 🪟 Windows | 🐧 Linux |
 | --- | --- | --- | --- | --- | --- | --- |
-| **API** | Hono typed client | Client generated by Swift OpenAPI Generator | Same generated client as iOS | Uses the KMP client | C# client generated from the OpenAPI description | Rust client generated from the OpenAPI description |
-| **Database** (on the device) | ➖ | SwiftData | SwiftData | Room, DataStore | SQLite (Entity Framework Core) | SQLite (rusqlite) |
 | **File storage** | File input, direct upload to S3 | PhotosPicker, background URLSession | File importer, drag and drop, URLSession | Photo Picker, WorkManager | File picker, drag and drop, HttpClient | File chooser portal, drag and drop |
 | **Blog and legal pages** | Pages built from files | Markdown in SwiftUI | Markdown in SwiftUI | Markdown in Compose | Markdown in WinUI | Markdown in GTK |
-| **Languages** | JSON (i18next) | String Catalog (`.xcstrings`) | String Catalog (`.xcstrings`) | `strings.xml` | Resource files (`.resw`) | gettext (`.po`) |
-| **AI** | Vercel AI SDK, streamed chat | Streamed with URLSession | Streamed with URLSession | Streamed with Ktor | Streamed with HttpClient | Streamed over HTTP |
 | **Contact form** | Page | SwiftUI form | SwiftUI form | Compose form | WinUI form | libadwaita form |
-| **Offline and lite version** | Service worker, lighter pages when the browser asks to save data | SwiftData copy, Low Data Mode | SwiftData copy, Low Data Mode | Room copy, WorkManager, Data Saver | SQLite copy, metered connections | SQLite copy, metered connections |
+| **Notifications** | Web Push with a service worker | UserNotifications, sent through APNs | UserNotifications, sent through APNs | Firebase Cloud Messaging, one channel per type | App notifications of the Windows App SDK, sent through WNS | Notification portal, shown by the app itself |
 | **Scheduled jobs** | Daily jobs on the server (Vercel Cron), pages refreshed on a timer | BackgroundTasks | NSBackgroundActivityScheduler | WorkManager | Background tasks of the Windows App SDK | Timer while the app is open |
+| **AI** | Vercel AI SDK, streamed chat | Streamed with URLSession | Streamed with URLSession | Streamed with Ktor | Streamed with HttpClient | Streamed over HTTP |
 
 **Cross-platform, with TypeScript screens**
 
 | Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
 | --- | --- | --- | --- | --- | --- |
-| **API** | Same typed client | Same typed client as the web | Same typed client as the web | Same typed client as the web | Same typed client as the web |
-| **Database** (on the device) | SQLite (expo-sqlite) | SQLite plugin | SQLite module | SQLite (better-sqlite3) | SQLite (SQL plugin) |
 | **File storage** | Expo ImagePicker | Camera and file plugins | File picker module | System file windows, drag and drop | File picker and upload plugins |
 | **Blog and legal pages** | Markdown screens | Web pages | Markdown screens | Web pages | Web pages |
-| **Languages** | JSON (i18next) | Same JSON as the web | JSON (i18next) | Same JSON as the web | Same JSON as the web |
-| **AI** | Same AI SDK hooks | Same AI SDK hooks as the web | Same AI SDK hooks as the web | Same AI SDK hooks as the web | Same AI SDK hooks as the web |
 | **Contact form** | Screen | Web form | Same screen as Expo | Web form | Web form |
-| **Offline and lite version** | SQLite copy, expo-network | SQLite plugin, network plugin | SQLite copy | SQLite copy, lighter web pages | SQL plugin, lighter web pages |
+| **Notifications** | expo-notifications | Push and local notification plugins | One small module per system | Electron notifications, shown by the app itself | Notification plugin, shown by the app itself |
 | **Scheduled jobs** | expo-background-task | Background Runner plugin | Timer while the app is open | Timer in the main process | Timer on the Rust side |
+| **AI** | Same AI SDK hooks | Same AI SDK hooks as the web | Same AI SDK hooks as the web | Same AI SDK hooks as the web | Same AI SDK hooks as the web |
 
 **Cross-platform, with their own language**
 
 | Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
 | --- | --- | --- | --- | --- | --- | --- |
-| **API** | Ktor client | Generated Dart client | C# client, shared with Windows | C# client, shared with Windows | Same Swift client as iOS | C++ client generated from the OpenAPI description |
-| **Database** (on the device) | Room for Android, iOS and desktop, DataStore for settings | SQLite (sqflite) | SQLite (Entity Framework Core) | SQLite (Entity Framework Core) | SQLite (skip-sql) | SQLite (Qt SQL) |
 | **File storage** | Shared upload, picker of each system | image_picker | Media picker, file picker | File picker, drag and drop | Media picker (skip-kit) | File window, drag and drop |
 | **Blog and legal pages** | Shared Markdown screens | Markdown widgets | Markdown pages | Markdown pages | Markdown in SwiftUI | Markdown in Qt Quick |
-| **Languages** | Compose resources | ARB files | Resource files (`.resx`) | Resource files (`.resx`) | String Catalog, as on iOS | Qt Linguist (`.ts`) |
-| **AI** | Shared stream, shared states | Streamed over HTTP | Streamed with HttpClient | Streamed with HttpClient | Same stream as iOS | Streamed with Qt Network |
 | **Contact form** | Shared form logic | Form widget | MAUI form | Avalonia form | SwiftUI form | Qt Quick form |
-| **Offline and lite version** | Room copy, Ktor cache | sqflite copy, connectivity_plus | SQLite copy, connectivity check | SQLite copy | SQLite copy | SQLite copy, network information |
-| **Scheduled jobs** | WorkManager and BackgroundTasks behind one shared interface | workmanager | System scheduler of each platform | Timer while the app is open | BackgroundTasks on iOS, WorkManager on Android | Timer while the app is open |
-
-</details>
-
-<details>
-<summary><b>🎛️ Interface and system</b>: UI kit, Notifications, Animations, Accessibility</summary>
-
-**Native**
-
-| Feature | 🌐 Web | 🍎 iOS | 💻 macOS | 🤖 Android | 🪟 Windows | 🐧 Linux |
-| --- | --- | --- | --- | --- | --- | --- |
-| **UI kit** | React, Tailwind CSS | SwiftUI | SwiftUI, AppKit where needed | Compose, Material 3 | WinUI 3, Fluent Design | GTK 4, libadwaita |
-| **Notifications** | Web Push with a service worker | UserNotifications, sent through APNs | UserNotifications, sent through APNs | Firebase Cloud Messaging, one channel per type | App notifications of the Windows App SDK, sent through WNS | Notification portal, shown by the app itself |
-| **Animations** | Motion and CSS, off with `prefers-reduced-motion` | SwiftUI, Reduce Motion | SwiftUI, Reduce Motion | Compose, follows the system animation setting | WinUI, follows the system animation setting | libadwaita, follows the system animation setting |
-| **Accessibility** | ARIA, keyboard, automatic checks | VoiceOver, Dynamic Type | VoiceOver, full keyboard access | TalkBack, Compose semantics | Narrator, UI Automation | Orca, GTK accessible roles |
-
-**Cross-platform, with TypeScript screens**
-
-| Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
-| --- | --- | --- | --- | --- | --- |
-| **UI kit** | React Native primitives, Expo UI for native controls | Same React and Tailwind CSS kit as the web | Same kit as Expo, plus menus and shortcuts | Same React and Tailwind CSS kit as the web | Same React and Tailwind CSS kit as the web |
-| **Notifications** | expo-notifications | Push and local notification plugins | One small module per system | Electron notifications, shown by the app itself | Notification plugin, shown by the app itself |
-| **Animations** | Reanimated and its reduced motion setting | Same as the web | React Native Animated | Same as the web | Same as the web |
-| **Accessibility** | Labels and roles for VoiceOver and TalkBack | Same as the web | Labels and roles for VoiceOver and Narrator | Same as the web | Same as the web |
-
-**Cross-platform, with their own language**
-
-| Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
-| --- | --- | --- | --- | --- | --- | --- |
-| **UI kit** | Compose Multiplatform | Widgets and theme | MAUI controls | Avalonia themes | SwiftUI, Compose on Android | Qt Quick Controls |
 | **Notifications** | Shared schedule, each side shows its own | flutter_local_notifications | One small native part per system | One small native part per system | skip-notify | Tray messages on the desktop, a native part on the phone |
-| **Animations** | Compose animations | Flutter animations, Lottie | MAUI animations, Lottie | Avalonia animations | SwiftUI animations, Lottie (skip-motion) | Qt Quick animations |
-| **Accessibility** | Compose semantics | Semantics widgets | Semantic properties | Automation peers | SwiftUI labels for VoiceOver and TalkBack | Accessible properties |
+| **Scheduled jobs** | WorkManager and BackgroundTasks behind one shared interface | workmanager | System scheduler of each platform | Timer while the app is open | BackgroundTasks on iOS, WorkManager on Android | Timer while the app is open |
+| **AI** | Shared stream, shared states | Streamed over HTTP | Streamed with HttpClient | Streamed with HttpClient | Same stream as iOS | Streamed with Qt Network |
 
 </details>
 
 <details>
-<summary><b>🔍 Quality</b>: Analytics, Feature flags, Monitoring, App tests, Code quality, Performance, Delivery</summary>
+<summary><b>🔍 4. Quality</b>: Accessibility, Animations, Offline and lite version, Performance, App tests, Monitoring, Feature flags, Analytics</summary>
 
 **Native**
 
 | Feature | 🌐 Web | 🍎 iOS | 💻 macOS | 🤖 Android | 🪟 Windows | 🐧 Linux |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Analytics** | PostHog JS | PostHog iOS | PostHog iOS (also made for macOS) | PostHog Android | PostHog .NET | PostHog Rust |
-| **Feature flags** | OpenFeature | OpenFeature Swift | OpenFeature Swift | OpenFeature Kotlin | OpenFeature .NET | OpenFeature Rust |
-| **Monitoring** | Sentry for Next.js | Sentry Apple | Sentry Apple | Sentry Android | Sentry for WinUI | Sentry Rust |
-| **App tests** | Playwright | XCUITest | XCUITest | Compose UI tests | MSTest on the WinUI thread | GTK tests run by `cargo test` |
-| **Code quality** | oxlint, oxfmt, TypeScript, Vitest | swift-format, Swift Testing | swift-format, Swift Testing | Android Lint, ktlint, JUnit | .NET analyzers, dotnet format, MSTest | Clippy, rustfmt, cargo test |
+| **Accessibility** | ARIA, keyboard, automatic checks | VoiceOver, Dynamic Type | VoiceOver, full keyboard access | TalkBack, Compose semantics | Narrator, UI Automation | Orca, GTK accessible roles |
+| **Animations** | Motion and CSS, off with `prefers-reduced-motion` | SwiftUI, Reduce Motion | SwiftUI, Reduce Motion | Compose, follows the system animation setting | WinUI, follows the system animation setting | libadwaita, follows the system animation setting |
+| **Offline and lite version** | Service worker, lighter pages when the browser asks to save data | SwiftData copy, Low Data Mode | SwiftData copy, Low Data Mode | Room copy, WorkManager, Data Saver | SQLite copy, metered connections | SQLite copy, metered connections |
 | **Performance** | Lighthouse, Web Vitals | Instruments, MetricKit | Instruments | Macrobenchmark, Baseline Profiles | Windows Performance Analyzer | Sysprof |
-| **Delivery** | GitHub Actions, Vercel | TestFlight, App Store | Mac App Store, or notarized download with Sparkle for updates | App bundle, Google Play tracks | MSIX, Microsoft Store, winget | Flatpak, Flathub |
+| **App tests** | Playwright | XCUITest | XCUITest | Compose UI tests | MSTest on the WinUI thread | GTK tests run by `cargo test` |
+| **Monitoring** | Sentry for Next.js | Sentry Apple | Sentry Apple | Sentry Android | Sentry for WinUI | Sentry Rust |
+| **Feature flags** | OpenFeature | OpenFeature Swift | OpenFeature Swift | OpenFeature Kotlin | OpenFeature .NET | OpenFeature Rust |
+| **Analytics** | PostHog JS | PostHog iOS | PostHog iOS (also made for macOS) | PostHog Android | PostHog .NET | PostHog Rust |
 
 **Cross-platform, with TypeScript screens**
 
 | Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
 | --- | --- | --- | --- | --- | --- |
-| **Analytics** | PostHog React Native | PostHog JS | PostHog React Native, to be tested on the desktop | PostHog JS | PostHog JS |
-| **Feature flags** | OpenFeature | OpenFeature, as on the web | OpenFeature | OpenFeature, as on the web | OpenFeature, as on the web |
-| **Monitoring** | Sentry React Native | Sentry Capacitor | Sentry React Native, to be tested on the desktop | Sentry Electron | Sentry for the page, Sentry Rust for the rest |
-| **App tests** | Maestro | Playwright on the pages, Maestro on the phone | Appium | Playwright | WebdriverIO |
-| **Code quality** | Same tools as the web | Same tools as the web | Same tools as the web | Same tools as the web | Web tools, plus Clippy and rustfmt |
+| **Accessibility** | Labels and roles for VoiceOver and TalkBack | Same as the web | Labels and roles for VoiceOver and Narrator | Same as the web | Same as the web |
+| **Animations** | Reanimated and its reduced motion setting | Same as the web | React Native Animated | Same as the web | Same as the web |
+| **Offline and lite version** | SQLite copy, expo-network | SQLite plugin, network plugin | SQLite copy | SQLite copy, lighter web pages | SQL plugin, lighter web pages |
 | **Performance** | Start-up time and smooth lists | Web tools, plus start-up time | Start-up time and memory | Web tools, plus memory and start-up time | Web tools, plus start-up time |
-| **Delivery** | EAS Build, Submit and Update | App Store and Google Play | Mac App Store or notarized download, MSIX | Electron Forge, updater on macOS and Windows | Tauri bundler and updater plugin |
+| **App tests** | Maestro | Playwright on the pages, Maestro on the phone | Appium | Playwright | WebdriverIO |
+| **Monitoring** | Sentry React Native | Sentry Capacitor | Sentry React Native, to be tested on the desktop | Sentry Electron | Sentry for the page, Sentry Rust for the rest |
+| **Feature flags** | OpenFeature | OpenFeature, as on the web | OpenFeature | OpenFeature, as on the web | OpenFeature, as on the web |
+| **Analytics** | PostHog React Native | PostHog JS | PostHog React Native, to be tested on the desktop | PostHog JS | PostHog JS |
 
 **Cross-platform, with their own language**
 
 | Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Analytics** | PostHog KMP | PostHog Flutter | PostHog .NET | PostHog .NET | PostHog (skip-posthog) | PostHog web API |
-| **Feature flags** | OpenFeature Kotlin (alpha) or PostHog KMP | PostHog Flutter | OpenFeature .NET | OpenFeature .NET | PostHog (skip-posthog) | PostHog web API |
-| **Monitoring** | Sentry KMP | Sentry Flutter | Sentry for .NET MAUI | Sentry .NET | Sentry (skip-sentry) | Sentry Native, with its Qt guide |
-| **App tests** | Shared Compose UI tests | integration_test | Appium | Avalonia headless tests | Swift tests run on both systems (SkipUnit) | Qt Test |
-| **Code quality** | ktlint, kotlin.test | flutter_lints, dart format, flutter test | .NET analyzers, dotnet format, MSTest | .NET analyzers, dotnet format, MSTest | swift-format, Swift tests | clang-format, clang-tidy, Qt Test |
+| **Accessibility** | Compose semantics | Semantics widgets | Semantic properties | Automation peers | SwiftUI labels for VoiceOver and TalkBack | Accessible properties |
+| **Animations** | Compose animations | Flutter animations, Lottie | MAUI animations, Lottie | Avalonia animations | SwiftUI animations, Lottie (skip-motion) | Qt Quick animations |
+| **Offline and lite version** | Room copy, Ktor cache | sqflite copy, connectivity_plus | SQLite copy, connectivity check | SQLite copy | SQLite copy | SQLite copy, network information |
 | **Performance** | The tools of each system | Flutter DevTools | dotnet-trace, start-up time | dotnet-trace, start-up time | Instruments, Android Studio profiler | QML Profiler |
-| **Delivery** | The store of each system | Flutter build, then the store of each system | The store of each system | One package per system | App Store and Google Play | Qt deployment tools, one package per system |
+| **App tests** | Shared Compose UI tests | integration_test | Appium | Avalonia headless tests | Swift tests run on both systems (SkipUnit) | Qt Test |
+| **Monitoring** | Sentry KMP | Sentry Flutter | Sentry for .NET MAUI | Sentry .NET | Sentry (skip-sentry) | Sentry Native, with its Qt guide |
+| **Feature flags** | OpenFeature Kotlin (alpha) or PostHog KMP | PostHog Flutter | OpenFeature .NET | OpenFeature .NET | PostHog (skip-posthog) | PostHog web API |
+| **Analytics** | PostHog KMP | PostHog Flutter | PostHog .NET | PostHog .NET | PostHog (skip-posthog) | PostHog web API |
 
 On Windows and Linux, the PostHog and OpenFeature versions are made for servers first, so the package has to add what an app needs, such as keeping events while offline.
+
+</details>
+
+<details>
+<summary><b>🚀 5. Launch and growth</b>: Delivery, Billing, Onboarding and paywall</summary>
+
+**Native**
+
+| Feature | 🌐 Web | 🍎 iOS | 💻 macOS | 🤖 Android | 🪟 Windows | 🐧 Linux |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Delivery** | GitHub Actions, Vercel | TestFlight, App Store | Mac App Store, or notarized download with Sparkle for updates | App bundle, Google Play tracks | MSIX, Microsoft Store, winget | Flatpak, Flathub |
+| **Billing** | Stripe Checkout | StoreKit 2 | StoreKit 2 in the Mac App Store, Stripe Checkout for a direct download | Google Play Billing Library | Stripe Checkout in the browser, or Microsoft Store purchases | Stripe Checkout in the browser |
+| **Onboarding and paywall** | ➖ | SwiftUI pages, StoreKit views | Welcome window, StoreKit views | Compose pager | WinUI pages | libadwaita carousel |
+
+**Cross-platform, with TypeScript screens**
+
+| Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
+| --- | --- | --- | --- | --- | --- |
+| **Delivery** | EAS Build, Submit and Update | App Store and Google Play | Mac App Store or notarized download, MSIX | Electron Forge, updater on macOS and Windows | Tauri bundler and updater plugin |
+| **Billing** | RevenueCat or Superwall | RevenueCat | Stripe Checkout in the browser | Stripe Checkout in the browser | Stripe Checkout in the browser |
+| **Onboarding and paywall** | Expo Router steps | Web pages, RevenueCat paywalls | Same steps as Expo | Web pages | Web pages |
+
+**Cross-platform, with their own language**
+
+| Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Delivery** | The store of each system | Flutter build, then the store of each system | The store of each system | One package per system | App Store and Google Play | Qt deployment tools, one package per system |
+| **Billing** | RevenueCat for Android and iOS, Stripe on desktop | RevenueCat | Store library of each phone, Stripe Checkout on Windows | Stripe Checkout in the browser on the desktop | RevenueCat (skip-revenue) | Stripe Checkout in the browser on the desktop |
+| **Onboarding and paywall** | Shared steps, RevenueCat paywalls | Page view | Carousel | Carousel | Same SwiftUI pages as iOS | Swipe view |
 
 </details>
 
