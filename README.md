@@ -1,6 +1,6 @@
 # electron-cli
 
-The [shared features](https://github.com/YohannDCz#shared-features) of my projects, turned into packages, with a native version for each platform. Eight more packages cover the rest of a project's life, from the animations to the stores.
+The [shared features](https://github.com/YohannDCz#shared-features) of my projects, turned into packages, with a native version for each platform. Fifteen more packages serve the steps of the [D9 system](https://github.com/YohannDCz/YohannDCz/tree/main/d9), from the database to the stores.
 
 🚧 **In creation.** This repository holds only this README for now: the list of packages to build, platform by platform. The goal is one command that adds a feature to a project, in the version made for its platform.
 
@@ -74,13 +74,14 @@ Despite its name, electron-cli isn't tied to the Electron framework, which is on
 
 ✅ already a package in one of my projects · 🟡 built inside an app, to extract · ⬜ to create · ➖ not needed on this platform · 🆕 added after the [check against the eight phases](#checked-against-the-eight-phases)
 
-The packages are grouped by type, in the order I build them.
+The packages are grouped by type, in the order I build them. Of the 31, 16 are the shared features of my profile. The 15 others serve D9 steps: Code quality, Database, Neon connection, Languages, Contact form, Scheduled jobs, AI, Accessibility, Animations, Offline and lite version, Performance, App tests, Monitoring, SEO and sharing, and Delivery.
 
 ### Native
 
 | Feature | Server | 🌐 Web | 🍎 iOS | 💻 macOS | 🤖 Android | 🪟 Windows | 🐧 Linux |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 🧱 **1. Foundations** | | | | | | | |
+| **Settings check** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Code quality** 🆕 | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Database** | ✅ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Neon connection** | ✅ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
@@ -92,6 +93,7 @@ The packages are grouped by type, in the order I build them.
 | **Sign-in** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Organizations** | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Admin panel** | ✅ | 🟡 | ➖ | ➖ | ➖ | ➖ | ➖ |
+| **Activity log** | ⬜ | ⬜ | ➖ | ➖ | ➖ | ➖ | ➖ |
 | 🗂️ **3. Content and contact** | | | | | | | |
 | **File storage** | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Blog and legal pages** | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -126,6 +128,7 @@ They all use the same server packages as the native versions.
 | Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | 🧱 **1. Foundations** | | | | | |
+| **Settings check** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Code quality** 🆕 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Database** | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **API** | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -160,6 +163,7 @@ They all use the same server packages as the native versions.
 | Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | 🧱 **1. Foundations** | | | | | | |
+| **Settings check** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Code quality** 🆕 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Database** | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | **API** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -201,27 +205,28 @@ My [GitHub profile](https://github.com/YohannDCz#project-status) follows each pr
 | 📚 **Docs** | Legal notice, Privacy policy, Terms, Cookie policy: **Blog and legal pages** | | README, Setup, Architecture, License: templates<br>Linear: by hand |
 | 🎨 **Design** | Design system, Empty states, Responsive, Theming: **UI kit**<br>Tokens: the `tokens` folder | Animations: **Animations** | User flow, Mockups, Store visuals: made in Figma |
 | 🌍 **Diversity** | i18n, RTL, Local formats: **Languages**<br>Compatibility: **App tests** | A11y, Large text: **Accessibility**<br>Reduced motion: **Animations**<br>Low connection: **Offline and lite version** | |
-| 🛠️ **Develop** | Features: the 10 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Scheduled: **Scheduled jobs**<br>Lint & types, Unit, Integration, Coverage, Security, Updates: **Code quality** | |
+| 🛠️ **Develop** | Features: the 12 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Scheduled: **Scheduled jobs**<br>Lint & types, Unit, Integration, Coverage, Security, Updates: **Code quality** | |
 | ✨ **Differentiate** | AI features: **AI**<br>Shortcuts: **UI kit**<br>Newsletter: **Email** | Performance: **Performance**<br>SEO: **SEO and sharing**<br>Offline, Lite version: **Offline and lite version** | Refactoring: by hand |
 | 🗄️ **Database** | Schema, Migrations, Seeds, Database rules, Populate, Export & delete: **Database**<br>Hosted, Backups: **Neon connection** | | |
 | 🚀 **Deploy** | Monitoring, Status: **Monitoring**<br>Feedback: **Contact form**<br>Maintenance: **Feature flags** | Build, CI, Stores, Rollback: **Delivery** | Hosting, Domain: set for each project |
 
-- **31 steps** were already covered by the 21 shared features. Some packages still have to grow for it: an import of real content and a data export in Database, shortcuts in UI kit, a newsletter in Email, runs on earlier system and browser versions in App tests, and a maintenance page in Feature flags. The legal pages come with a structure to fill in, and each project writes its own text.
-- **20 steps** had no package. Eight new ones cover them, which makes **29 packages**.
+- **31 steps** were already covered by the first 21 packages. Some packages still have to grow for it: an import of real content and a data export in Database, shortcuts in UI kit, a newsletter in Email, runs on earlier system and browser versions in App tests, and a maintenance page in Feature flags. The legal pages come with a structure to fill in, and each project writes its own text.
+- **20 steps** had no package. Eight new ones cover them. With Settings check and Activity log, added later, that makes **31 packages**.
 - **11 steps** are documents, so the command creates them from templates.
 - **7 steps** stay by hand.
 
-In the other direction, 10 features have no step of their own, because they are the code of the app itself: Sign-in, Organizations, Billing, Admin panel, API, File storage, Analytics, Onboarding and paywall, Notifications and Waitlist.
+In the other direction, 12 features have no step of their own, because they are the code of the app itself: Sign-in, Organizations, Billing, Admin panel, API, File storage, Analytics, Onboarding and paywall, Notifications, Waitlist, Settings check and Activity log.
 
 ## How each feature is built, platform by platform
 
 <details open>
-<summary><b>🧱 1. Foundations</b>: Code quality, Database, API, UI kit, Languages</summary>
+<summary><b>🧱 1. Foundations</b>: Settings check, Code quality, Database, API, UI kit, Languages</summary>
 
 **Native**
 
 | Feature | 🌐 Web | 🍎 iOS | 💻 macOS | 🤖 Android | 🪟 Windows | 🐧 Linux |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Settings check** | Zod schema read at build time | Check of the build settings at start | Same check as iOS | Gradle check, `BuildConfig` | Options validation (.NET) | Typed settings (serde) |
 | **Code quality** | oxlint, oxfmt, TypeScript, Vitest | swift-format, Swift Testing | swift-format, Swift Testing | Android Lint, ktlint, JUnit | .NET analyzers, dotnet format, MSTest | Clippy, rustfmt, cargo test |
 | **Database** (on the device) | ➖ | SwiftData | SwiftData | Room, DataStore | SQLite (Entity Framework Core) | SQLite (rusqlite) |
 | **API** | Hono typed client | Client generated by Swift OpenAPI Generator | Same generated client as iOS | Uses the KMP client | C# client generated from the OpenAPI description | Rust client generated from the OpenAPI description |
@@ -232,6 +237,7 @@ In the other direction, 10 features have no step of their own, because they are 
 
 | Feature | ⚛️ Expo | ⚡ Capacitor | 🖥️ RN desktop | 🧲 Electron | 🦀 Tauri |
 | --- | --- | --- | --- | --- | --- |
+| **Settings check** | Same Zod schema, in the app config | Same check as the web | Same check as Expo | Same check as the web | Same check as the web, and serde on the Rust side |
 | **Code quality** | Same tools as the web | Same tools as the web | Same tools as the web | Same tools as the web | Web tools, plus Clippy and rustfmt |
 | **Database** (on the device) | SQLite (expo-sqlite) | SQLite plugin | SQLite module | SQLite (better-sqlite3) | SQLite (SQL plugin) |
 | **API** | Same typed client | Same typed client as the web | Same typed client as the web | Same typed client as the web | Same typed client as the web |
@@ -242,6 +248,7 @@ In the other direction, 10 features have no step of their own, because they are 
 
 | Feature | 🔀 KMP | 🐦 Flutter | 🔷 .NET MAUI | 🏝️ Avalonia | ⏭️ Skip | 🧩 Qt |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Settings check** | Gradle check, shared with Android | Check of the `--dart-define` values at start | Options validation (.NET) | Options validation (.NET) | Same check as iOS | Check at start |
 | **Code quality** | ktlint, kotlin.test | flutter_lints, dart format, flutter test | .NET analyzers, dotnet format, MSTest | .NET analyzers, dotnet format, MSTest | swift-format, Swift tests | clang-format, clang-tidy, Qt Test |
 | **Database** (on the device) | Room for Android, iOS and desktop, DataStore for settings | SQLite (sqflite) | SQLite (Entity Framework Core) | SQLite (Entity Framework Core) | SQLite (skip-sql) | SQLite (Qt SQL) |
 | **API** | Ktor client | Generated Dart client | C# client, shared with Windows | C# client, shared with Windows | Same Swift client as iOS | C++ client generated from the OpenAPI description |
@@ -389,7 +396,7 @@ On Windows and Linux, the PostHog and OpenFeature versions are made for servers 
 
 </details>
 
-**Admin panel**, **Waitlist** and **SEO and sharing** (sitemap, page descriptions, sharing images) stay on the web. **Email** and the **Neon connection** stay on the server, so they need no native version.
+**Admin panel**, **Activity log**, **Waitlist** and **SEO and sharing** (sitemap, page descriptions, sharing images) stay on the web. **Email** and the **Neon connection** stay on the server, so they need no native version.
 
 ## What is specific to each platform
 
