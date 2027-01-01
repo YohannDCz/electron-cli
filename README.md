@@ -197,23 +197,23 @@ On the phone and desktop side, **Database** means the storage on the device. **A
 
 ## Checked against the eight phases
 
-My [GitHub profile](https://github.com/YohannDCz#project-status) follows each project through eight phases and 69 steps. Each step should be served by a package, a template, or nothing on purpose.
+My [GitHub profile](https://github.com/YohannDCz#project-status) follows each project through eight phases and 81 steps. Each step should be served by a package, a template, or nothing on purpose.
 
 | Phase | Already covered | New package | Not a package |
 | --- | --- | --- | --- |
-| 🧭 **Drive** | | | The seven documents: templates |
-| 📚 **Docs** | Legal notice, Privacy policy, Terms, Cookie policy: **Blog and legal pages** | | README, Setup, Architecture, License: templates<br>Linear: by hand |
-| 🎨 **Design** | Design system, Empty states, Responsive, Theming: **UI kit**<br>Tokens: the `tokens` folder | Animations: **Animations** | User flow, Mockups, Store visuals: made in Figma |
-| 🌍 **Diversity** | i18n, RTL, Local formats: **Languages**<br>Compatibility: **App tests** | A11y, Large text: **Accessibility**<br>Reduced motion: **Animations**<br>Low connection: **Offline and lite version** | |
-| 🛠️ **Develop** | Features: the 12 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Scheduled: **Scheduled jobs**<br>Lint & types, Unit, Integration, Coverage, Security, Updates: **Code quality** | |
-| ✨ **Differentiate** | AI features: **AI**<br>Shortcuts: **UI kit**<br>Newsletter: **Email** | Performance: **Performance**<br>SEO: **SEO and sharing**<br>Offline, Lite version: **Offline and lite version** | Refactoring: by hand |
-| 🗄️ **Database** | Schema, Migrations, Seeds, Database rules, Populate, Export & delete: **Database**<br>Hosted, Backups: **Neon connection** | | |
-| 🚀 **Deploy** | Monitoring, Status: **Monitoring**<br>Feedback: **Contact form**<br>Maintenance: **Feature flags** | Build, CI, Stores, Rollback: **Delivery** | Hosting, Domain: set for each project |
+| 🧭 **Drive** | | | The seven documents: templates<br>Name check, User tests: by hand |
+| 📚 **Docs** | Legal notice, Privacy policy, Terms, Cookie policy: **Blog and legal pages** | | README, Setup, Architecture, Decisions, License, User help: templates<br>Linear: by hand |
+| 🎨 **Design** | Design system, Empty states, Navigation, Responsive, Theming: **UI kit**<br>Tokens: the `tokens` folder | Animations: **Animations** | User flow, Mockups, Store visuals: made in Figma |
+| 🌍 **Diversity** | i18n, RTL, Local formats: **Languages**<br>Compatibility, Orientation: **App tests** | A11y, Easy to tap, Large text: **Accessibility**<br>Reduced motion: **Animations**<br>Low connection: **Offline and lite version** | |
+| 🛠️ **Develop** | Features: the 12 other features<br>Debug: **Monitoring**<br>E2E: **App tests** | Scheduled: **Scheduled jobs**<br>Lint & types, Unit, Integration, Coverage, Security, Updates: **Code quality**<br>Clean install: **Delivery** | |
+| ✨ **Differentiate** | AI features: **AI**<br>Shortcuts, Undo, Sharing: **UI kit**<br>Newsletter: **Email** | Performance: **Performance**<br>SEO: **SEO and sharing**<br>Offline, Lite version: **Offline and lite version** | Refactoring: by hand |
+| 🗄️ **Database** | Schema, Migrations, Seeds, Database rules, Fast queries, Populate, Export & delete: **Database**<br>Hosted, Backups: **Neon connection** | | |
+| 🚀 **Deploy** | Monitoring, Status: **Monitoring**<br>Feedback: **Contact form**<br>Maintenance: **Feature flags** | Build, CI, Stores, Rollback: **Delivery** | Hosting, Domain, Spending limit: set for each project |
 
-- **31 steps** were already covered by the first 21 packages. Some packages still have to grow for it: an import of real content and a data export in Database, shortcuts in UI kit, a newsletter in Email, runs on earlier system and browser versions in App tests, and a maintenance page in Feature flags. The legal pages come with a structure to fill in, and each project writes its own text.
-- **20 steps** had no package. Eight new ones cover them. With Settings check and Activity log, added later, that makes **31 packages**.
-- **11 steps** are documents, so the command creates them from templates.
-- **7 steps** stay by hand.
+- **36 steps** were already covered by the first 21 packages. Some packages still have to grow for it: an import of real content, a data export and a speed check of the searches in Database, shortcuts, an undo and a share button in UI kit, a newsletter in Email, runs on earlier system and browser versions and with the phone on its side in App tests, and a maintenance page in Feature flags. The legal pages come with a structure to fill in, and each project writes its own text.
+- **22 steps** had no package. Eight new ones cover them. With Settings check and Activity log, added later, that makes **31 packages**.
+- **13 steps** are documents, so the command creates them from templates.
+- **10 steps** stay by hand.
 
 In the other direction, 12 features have no step of their own, because they are the code of the app itself: Sign-in, Organizations, Billing, Admin panel, API, File storage, Analytics, Onboarding and paywall, Notifications, Waitlist, Settings check and Activity log.
 
@@ -396,7 +396,7 @@ On Windows and Linux, the PostHog and OpenFeature versions are made for servers 
 
 </details>
 
-**Admin panel**, **Activity log**, **Waitlist** and **SEO and sharing** (sitemap, page descriptions, sharing images) stay on the web. **Email** and the **Neon connection** stay on the server, so they need no native version.
+**Admin panel**, **Activity log**, **Waitlist** and **SEO and sharing** (sitemap, page descriptions, sharing images) stay on the web. The share button of the apps is part of the **UI kit**. **Email** and the **Neon connection** stay on the server, so they need no native version.
 
 ## What is specific to each platform
 
